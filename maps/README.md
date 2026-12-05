@@ -57,8 +57,8 @@ response.json must contain the answer JSON (or the normalized decision document)
 - data/manifest.json: hashes, row counts, run dates and non-TypeSafe cost estimates.
 - experts/: source extracts, licence provenance, comparisons and gaps. No rescaled CPI series.
 
-[Licence details](../LICENSE-DATA.md) distinguish original material, V-Dem-derived fields and original CPI values. TypeSafe costs and revealing totals are omitted; [the note and provider-terms table](docs/methods-and-data.md#cost-disclosure-and-publication-note) explain why. Publicity qualifications remain for review before public launch. No separate CSV-bucket URL has yet been supplied.
+[Licence details](../LICENSE-DATA.md) distinguish original material, V-Dem-derived fields and original CPI values. TypeSafe costs and revealing totals are omitted; [the note and provider-terms table](docs/methods-and-data.md#cost-disclosure-and-publication-note) explain why.
 
-## Draft-note discrepancies
+## Article figures
 
-The table reproduction passes independently of the older article notes. The headline checker retains the notes' original expectations and exits 1 if they differ; reproduce.py reports this as draft_article_notes_match=false while still verifying the table hashes. See [verified findings](docs/findings.md) for the two numerical differences and the full recovered-decline count. No ratings are changed to make prose match.
+reproduce.py also checks the figures quoted in the article and reports article_findings_match. See [verified findings](docs/findings.md) for how three of them are rounded or counted. No rating is changed to make prose match.

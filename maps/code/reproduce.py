@@ -37,10 +37,10 @@ def main():
         from headlines import evaluate
         headline = evaluate(out)
         print(json.dumps({'headline_checks_passed':headline['passed'], 'headline_checks_total':headline['total'],
-                          'draft_note_differences':[c for c in headline['checks'] if not c['passed']],
+                          'article_finding_differences':[c for c in headline['checks'] if not c['passed']],
                           'consensus':headline['consensus']}, indent=2))
         print(json.dumps({'manifest_files_verified':len(manifest['files']), 'tables_identical':len(matches),
-                          'summary_sha256':matches['results_summary.csv'], 'draft_article_notes_match':headline['passed'] == headline['total'],
+                          'summary_sha256':matches['results_summary.csv'], 'article_findings_match':headline['passed'] == headline['total'],
                           'temporary_output':'removed on exit'}, indent=2))
 
 if __name__ == '__main__':
