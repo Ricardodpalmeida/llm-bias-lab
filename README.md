@@ -46,13 +46,14 @@ It verifies the hash of every published file, recomputes nine analysis tables by
 
 | File | What it holds |
 | --- | --- |
+| [answers.xlsx](maps/data/answers.xlsx) | **Start here.** Every rating in readable form: the question asked, the scale shown, the rating, the model's own explanation or reason for declining, plus the exact prompts. Opens directly in Excel |
 | [results_summary.csv](maps/data/results_summary.csv) | One row per model, place and question: mean, spread, declines and the expert value |
 | [answers.csv.gz](maps/data/answers.csv.gz) | Every accepted rating in the main design, about 228,000 rows |
 | [variants/](maps/data/variants/) | GPT-4o on 50-place lists, the Chinese/English test and the pilot, kept apart |
 | [recovered/](maps/data/recovered/) | 13 calls recovered after a formatting fix, clearly marked |
 | [manifest.json](maps/data/manifest.json) | SHA-256 and row count of every file, run dates |
 
-The data dictionary is in [maps/docs/data-dictionary.md](maps/docs/data-dictionary.md).
+The CSV files are the canonical data and use commas. In Excel set to a language that uses decimal commas, open them with Data > From Text/CSV, or use answers.xlsx. The data dictionary is in [maps/docs/data-dictionary.md](maps/docs/data-dictionary.md).
 
 ## How the design limits bias
 

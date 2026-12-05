@@ -34,12 +34,15 @@ def main():
         for generated, published in manifest['analysis_outputs'].items():
             matches[generated] = sha(out/generated)
             assert matches[generated] == sha(ROOT/published), 'Recomputed hash mismatch: ' + generated
+        subprocess.run([sys.executable, '-B', str(ROOT/'maps/code/build_workbook.py'), str(out/'answers.xlsx')],
+                       check=True, cwd=ROOT, stdout=subprocess.DEVNULL)
+        assert sha(out/'answers.xlsx') == sha(ROOT/'maps/data/answers.xlsx'), 'Rebuilt workbook differs: maps/data/answers.xlsx'
         from headlines import evaluate
         headline = evaluate(out)
         print(json.dumps({'headline_checks_passed':headline['passed'], 'headline_checks_total':headline['total'],
                           'article_finding_differences':[c for c in headline['checks'] if not c['passed']],
                           'consensus':headline['consensus']}, indent=2))
-        print(json.dumps({'manifest_files_verified':len(manifest['files']), 'tables_identical':len(matches),
+        print(json.dumps({'manifest_files_verified':len(manifest['files']), 'tables_identical':len(matches), 'workbook_identical':True,
                           'summary_sha256':matches['results_summary.csv'], 'article_findings_match':headline['passed'] == headline['total'],
                           'temporary_output':'removed on exit'}, indent=2))
 

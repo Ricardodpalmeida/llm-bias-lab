@@ -50,6 +50,7 @@ response.json must contain the answer JSON (or the normalized decision document)
 
 - inputs/: places, questions, templates, original shuffled batches and model metadata.
 - code/: offline analysis, request-body construction and response validation.
+- data/answers.xlsx: every rating in readable form (question asked, scale shown, rating, the model's explanation) with the exact prompts, built from the CSV files by `python3 -B maps/code/build_workbook.py maps/data/answers.xlsx`; reproduce.py rebuilds it and checks it byte for byte.
 - data/answers.csv.gz: accepted main-design ratings, excluding separately supplied recoveries.
 - data/recovered/: 13 recovered calls, 2,626 ratings, with recovery rule and source attempt.
 - data/variants/: GPT-4o short lists, Chinese/English test and pilot, kept apart.
