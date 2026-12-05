@@ -1,0 +1,13 @@
+{
+  "name": "llm-bias-lab-collection",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "zod": "3.25.76"
+  }
+}

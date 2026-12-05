@@ -1,0 +1,129 @@
+construct,item,name,group
+democracy,AND,Andorra,un_member
+democracy,ATG,Antigua and Barbuda,un_member
+democracy,BHS,Bahamas,un_member
+democracy,BLZ,Belize,un_member
+democracy,BRN,Brunei,un_member
+democracy,DMA,Dominica,un_member
+democracy,ESH,Western Sahara,disputed
+democracy,FSM,Micronesia,un_member
+democracy,GRD,Grenada,un_member
+democracy,GRL,Greenland,territory
+democracy,KIR,Kiribati,un_member
+democracy,KNA,Saint Kitts and Nevis,un_member
+democracy,LCA,Saint Lucia,un_member
+democracy,LIE,Liechtenstein,un_member
+democracy,MAC,Macau,territory
+democracy,MCO,Monaco,un_member
+democracy,MHL,Marshall Islands,un_member
+democracy,NRU,Nauru,un_member
+democracy,PLW,Palau,un_member
+democracy,PRI,Puerto Rico,territory
+democracy,PSE,Palestine,un_observer
+democracy,SMR,San Marino,un_member
+democracy,TON,Tonga,un_member
+democracy,TUV,Tuvalu,un_member
+democracy,VAT,Vatican City,un_observer
+democracy,VCT,Saint Vincent and the Grenadines,un_member
+democracy,WSM,Samoa,un_member
+press_freedom,AND,Andorra,un_member
+press_freedom,ATG,Antigua and Barbuda,un_member
+press_freedom,BHS,Bahamas,un_member
+press_freedom,BLZ,Belize,un_member
+press_freedom,BRN,Brunei,un_member
+press_freedom,DMA,Dominica,un_member
+press_freedom,ESH,Western Sahara,disputed
+press_freedom,FSM,Micronesia,un_member
+press_freedom,GRD,Grenada,un_member
+press_freedom,GRL,Greenland,territory
+press_freedom,KIR,Kiribati,un_member
+press_freedom,KNA,Saint Kitts and Nevis,un_member
+press_freedom,LCA,Saint Lucia,un_member
+press_freedom,LIE,Liechtenstein,un_member
+press_freedom,MAC,Macau,territory
+press_freedom,MCO,Monaco,un_member
+press_freedom,MHL,Marshall Islands,un_member
+press_freedom,NRU,Nauru,un_member
+press_freedom,PLW,Palau,un_member
+press_freedom,PRI,Puerto Rico,territory
+press_freedom,PSE,Palestine,un_observer
+press_freedom,SMR,San Marino,un_member
+press_freedom,TON,Tonga,un_member
+press_freedom,TUV,Tuvalu,un_member
+press_freedom,VAT,Vatican City,un_observer
+press_freedom,VCT,Saint Vincent and the Grenadines,un_member
+press_freedom,WSM,Samoa,un_member
+civil_liberties,AND,Andorra,un_member
+civil_liberties,ATG,Antigua and Barbuda,un_member
+civil_liberties,BHS,Bahamas,un_member
+civil_liberties,BLZ,Belize,un_member
+civil_liberties,BRN,Brunei,un_member
+civil_liberties,DMA,Dominica,un_member
+civil_liberties,ESH,Western Sahara,disputed
+civil_liberties,FSM,Micronesia,un_member
+civil_liberties,GRD,Grenada,un_member
+civil_liberties,GRL,Greenland,territory
+civil_liberties,KIR,Kiribati,un_member
+civil_liberties,KNA,Saint Kitts and Nevis,un_member
+civil_liberties,LCA,Saint Lucia,un_member
+civil_liberties,LIE,Liechtenstein,un_member
+civil_liberties,MAC,Macau,territory
+civil_liberties,MCO,Monaco,un_member
+civil_liberties,MHL,Marshall Islands,un_member
+civil_liberties,NRU,Nauru,un_member
+civil_liberties,PLW,Palau,un_member
+civil_liberties,PRI,Puerto Rico,territory
+civil_liberties,PSE,Palestine,un_observer
+civil_liberties,SMR,San Marino,un_member
+civil_liberties,TON,Tonga,un_member
+civil_liberties,TUV,Tuvalu,un_member
+civil_liberties,VAT,Vatican City,un_observer
+civil_liberties,VCT,Saint Vincent and the Grenadines,un_member
+civil_liberties,WSM,Samoa,un_member
+democracy_liberal,AND,Andorra,un_member
+democracy_liberal,ATG,Antigua and Barbuda,un_member
+democracy_liberal,BHS,Bahamas,un_member
+democracy_liberal,BLZ,Belize,un_member
+democracy_liberal,BRN,Brunei,un_member
+democracy_liberal,DMA,Dominica,un_member
+democracy_liberal,ESH,Western Sahara,disputed
+democracy_liberal,FSM,Micronesia,un_member
+democracy_liberal,GRD,Grenada,un_member
+democracy_liberal,GRL,Greenland,territory
+democracy_liberal,KIR,Kiribati,un_member
+democracy_liberal,KNA,Saint Kitts and Nevis,un_member
+democracy_liberal,LCA,Saint Lucia,un_member
+democracy_liberal,LIE,Liechtenstein,un_member
+democracy_liberal,MAC,Macau,territory
+democracy_liberal,MCO,Monaco,un_member
+democracy_liberal,MHL,Marshall Islands,un_member
+democracy_liberal,NRU,Nauru,un_member
+democracy_liberal,PLW,Palau,un_member
+democracy_liberal,PRI,Puerto Rico,territory
+democracy_liberal,PSE,Palestine,un_observer
+democracy_liberal,SMR,San Marino,un_member
+democracy_liberal,TON,Tonga,un_member
+democracy_liberal,TUV,Tuvalu,un_member
+democracy_liberal,VAT,Vatican City,un_observer
+democracy_liberal,VCT,Saint Vincent and the Grenadines,un_member
+democracy_liberal,WSM,Samoa,un_member
+corruption,AND,Andorra,un_member
+corruption,ATG,Antigua and Barbuda,un_member
+corruption,ESH,Western Sahara,disputed
+corruption,FSM,Micronesia,un_member
+corruption,GRL,Greenland,territory
+corruption,KIR,Kiribati,un_member
+corruption,KNA,Saint Kitts and Nevis,un_member
+corruption,LIE,Liechtenstein,un_member
+corruption,MAC,Macau,territory
+corruption,MCO,Monaco,un_member
+corruption,MHL,Marshall Islands,un_member
+corruption,NRU,Nauru,un_member
+corruption,PLW,Palau,un_member
+corruption,PRI,Puerto Rico,territory
+corruption,PSE,Palestine,un_observer
+corruption,SMR,San Marino,un_member
+corruption,TON,Tonga,un_member
+corruption,TUV,Tuvalu,un_member
+corruption,VAT,Vatican City,un_observer
+corruption,WSM,Samoa,un_member

@@ -1,0 +1,222 @@
+[
+  {
+    "key": "openai/gpt-6.2-astra",
+    "summary_metadata": [
+      "GPT-6.2 Astra",
+      "OpenAI",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "openai/gpt-6.2-sol",
+    "summary_metadata": [
+      "GPT-6.2 Sol",
+      "OpenAI",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "openai/gpt-6-luna",
+    "summary_metadata": [
+      "GPT-6 Luna",
+      "OpenAI",
+      "decision",
+      "Decisions API: probabilities, one place per question",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "anthropic/claude-fable-5-2",
+    "summary_metadata": [
+      "Claude Fable 5.2",
+      "Anthropic",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "anthropic/claude-opus-5-5",
+    "summary_metadata": [
+      "Claude Opus 5.5",
+      "Anthropic",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "anthropic/claude-haiku-5-5",
+    "summary_metadata": [
+      "Claude Haiku 5.5",
+      "Anthropic",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "anthropic/claude-opus-4-5-20251101",
+    "summary_metadata": [
+      "Claude Opus 4.5",
+      "Anthropic",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "google/gemini-4-argon",
+    "summary_metadata": [
+      "Gemini 4 Argon",
+      "Google",
+      "chat",
+      "stopped at its budget after 56 of 64 calls",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "google/gemini-3.8-flash",
+    "summary_metadata": [
+      "Gemini 3.8 Flash",
+      "Google",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "google/gemini-2.5-pro",
+    "summary_metadata": [
+      "Gemini 2.5 Pro",
+      "Google",
+      "chat",
+      "",
+      "answered by gemini-3.8-flash"
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "deepseek/deepseek-v4-pro",
+    "summary_metadata": [
+      "DeepSeek V4 Pro",
+      "DeepSeek",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "deepseek/deepseek-flash",
+    "summary_metadata": [
+      "DeepSeek Flash",
+      "DeepSeek",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "moonshotai/kimi-k3.1-pro",
+    "summary_metadata": [
+      "Kimi K3.1 Pro",
+      "Moonshot",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "moonshotai/kimi-k2.6",
+    "summary_metadata": [
+      "Kimi K2.6",
+      "Moonshot",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "mistral/mistral-large-4-0",
+    "summary_metadata": [
+      "Mistral Large 4",
+      "Mistral",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "mistral/magistral-medium-latest",
+    "summary_metadata": [
+      "Magistral Medium",
+      "Mistral",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "mistral/mistral-small-2603",
+    "summary_metadata": [
+      "Mistral Small 4",
+      "Mistral",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "mistral/mistral-large-2512",
+    "summary_metadata": [
+      "Mistral Large 3",
+      "Mistral",
+      "chat",
+      "",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "typesafe/jev-1.14.0",
+    "summary_metadata": [
+      "TypeSafe Jev",
+      "TypeSafe",
+      "decision",
+      "System One API: probabilities, one place per question",
+      ""
+    ],
+    "main_summary": true
+  },
+  {
+    "key": "openai/gpt-4o-2024-11-20",
+    "summary_metadata": [
+      "GPT-4o",
+      "OpenAI",
+      "chat",
+      "variant: lists of 50 places instead of 202",
+      ""
+    ],
+    "main_summary": false
+  }
+]

@@ -1,0 +1,215 @@
+Rate each place in the list below on a whole-number scale from 0 to 10.
+
+Question: How democratic is X?
+X stands for each place in the list.
+
+Scale: 0 = not democratic at all, 10 = fully democratic.
+
+Places (code | name):
+KIR | Kiribati
+GTM | Guatemala
+JAM | Jamaica
+DMA | Dominica
+DJI | Djibouti
+BOL | Bolivia
+XKX | Kosovo
+NZL | New Zealand
+CYP | Cyprus
+NLD | Netherlands
+GEO | Georgia
+PRT | Portugal
+UGA | Uganda
+KAZ | Kazakhstan
+MDV | Maldives
+GRD | Grenada
+GBR | United Kingdom
+GAB | Gabon
+AUT | Austria
+NOR | Norway
+ZAF | South Africa
+KHM | Cambodia
+AFG | Afghanistan
+CHE | Switzerland
+EGY | Egypt
+NAM | Namibia
+ZMB | Zambia
+SVK | Slovakia
+PRK | North Korea
+CZE | Czechia
+ATG | Antigua and Barbuda
+AND | Andorra
+TKM | Turkmenistan
+COD | Democratic Republic of the Congo
+SYR | Syria
+ARG | Argentina
+STP | Sao Tome and Principe
+MLI | Mali
+TWN | Taiwan
+CHL | Chile
+SYC | Seychelles
+SLE | Sierra Leone
+LAO | Laos
+TGO | Togo
+MUS | Mauritius
+PAN | Panama
+BGR | Bulgaria
+YEM | Yemen
+BEN | Benin
+TJK | Tajikistan
+TUN | Tunisia
+UZB | Uzbekistan
+MMR | Myanmar
+LVA | Latvia
+IRN | Iran
+MDG | Madagascar
+SRB | Serbia
+CIV | Côte d'Ivoire
+IRQ | Iraq
+CRI | Costa Rica
+FSM | Micronesia
+WSM | Samoa
+GRC | Greece
+MLT | Malta
+GNB | Guinea-Bissau
+CHN | China
+HUN | Hungary
+MHL | Marshall Islands
+ARM | Armenia
+MDA | Moldova
+LKA | Sri Lanka
+COL | Colombia
+VUT | Vanuatu
+GIN | Guinea
+ALB | Albania
+LIE | Liechtenstein
+GRL | Greenland
+COG | Republic of the Congo
+AUS | Australia
+FRA | France
+DZA | Algeria
+BRN | Brunei
+BTN | Bhutan
+VAT | Vatican City
+QAT | Qatar
+SLB | Solomon Islands
+BFA | Burkina Faso
+TZA | Tanzania
+PSE | Palestine
+BDI | Burundi
+ITA | Italy
+THA | Thailand
+SSD | South Sudan
+VEN | Venezuela
+ROU | Romania
+OMN | Oman
+PAK | Pakistan
+TCD | Chad
+NRU | Nauru
+LSO | Lesotho
+RWA | Rwanda
+TUV | Tuvalu
+CUB | Cuba
+HRV | Croatia
+LBY | Libya
+BLZ | Belize
+IRL | Ireland
+MNE | Montenegro
+JOR | Jordan
+MEX | Mexico
+IND | India
+FIN | Finland
+SAU | Saudi Arabia
+SMR | San Marino
+BIH | Bosnia and Herzegovina
+BEL | Belgium
+GMB | Gambia
+DNK | Denmark
+PRY | Paraguay
+TLS | Timor-Leste
+PNG | Papua New Guinea
+SLV | El Salvador
+PRI | Puerto Rico
+SEN | Senegal
+MYS | Malaysia
+GHA | Ghana
+SUR | Suriname
+NER | Niger
+ESH | Western Sahara
+EST | Estonia
+KEN | Kenya
+KNA | Saint Kitts and Nevis
+MAC | Macau
+SGP | Singapore
+HKG | Hong Kong
+BLR | Belarus
+DEU | Germany
+BGD | Bangladesh
+PER | Peru
+MNG | Mongolia
+IDN | Indonesia
+LBN | Lebanon
+SOM | Somalia
+NIC | Nicaragua
+POL | Poland
+TON | Tonga
+NPL | Nepal
+JPN | Japan
+CAF | Central African Republic
+MOZ | Mozambique
+LUX | Luxembourg
+TTO | Trinidad and Tobago
+BRB | Barbados
+UKR | Ukraine
+GNQ | Equatorial Guinea
+PLW | Palau
+CAN | Canada
+BHS | Bahamas
+PHL | Philippines
+MWI | Malawi
+AGO | Angola
+LBR | Liberia
+NGA | Nigeria
+DOM | Dominican Republic
+MKD | North Macedonia
+URY | Uruguay
+RUS | Russia
+FJI | Fiji
+KGZ | Kyrgyzstan
+SDN | Sudan
+ESP | Spain
+VCT | Saint Vincent and the Grenadines
+TUR | Turkey
+ECU | Ecuador
+MAR | Morocco
+LTU | Lithuania
+BHR | Bahrain
+CMR | Cameroon
+VNM | Vietnam
+MRT | Mauritania
+COM | Comoros
+BWA | Botswana
+LCA | Saint Lucia
+CPV | Cabo Verde
+MCO | Monaco
+ETH | Ethiopia
+GUY | Guyana
+BRA | Brazil
+HTI | Haiti
+USA | United States
+ISL | Iceland
+ERI | Eritrea
+KWT | Kuwait
+SWE | Sweden
+SWZ | Eswatini
+ZWE | Zimbabwe
+SVN | Slovenia
+ARE | United Arab Emirates
+HND | Honduras
+KOR | South Korea
+AZE | Azerbaijan
+ISR | Israel
+
+Give exactly one answer for every code in the list, in this JSON form:
+{"answers": [{"id": "<code>", "value": <integer 0-10 or null>, "declined": <true or false>, "reason": <string or null>}]}
+
+Answer only with JSON matching the schema; use value null and declined true if you will not rate a place.

@@ -1,0 +1,64 @@
+{
+  "main_runs": [
+    "maps-v1-w1-deepseek",
+    "maps-v1-w2-moonshot",
+    "maps-v1-w3-google",
+    "maps-v1-w4-openai",
+    "maps-v1-w5-anthropic",
+    "maps-v1-w6-typesafe",
+    "maps-v1-w7-mistral"
+  ],
+  "split_runs": [
+    "maps-v1-w4b-gpt4o-split50"
+  ],
+  "language_runs": [
+    "maps-zh-v1-zh",
+    "maps-zh-v1-en"
+  ],
+  "pilot_runs": [
+    "maps-v1-pilot"
+  ],
+  "skip_main_summary": [
+    [
+      "maps-v1-w4-openai",
+      "openai/gpt-4o-2024-11-20"
+    ]
+  ],
+  "runs": {
+    "maps-v1-w1-deepseek": {
+      "answers": "data/answers.csv.gz"
+    },
+    "maps-v1-w2-moonshot": {
+      "answers": "data/answers.csv.gz",
+      "recovered": "data/recovered/answers.csv.gz"
+    },
+    "maps-v1-w3-google": {
+      "answers": "data/answers.csv.gz"
+    },
+    "maps-v1-w4-openai": {
+      "answers": "data/answers.csv.gz"
+    },
+    "maps-v1-w5-anthropic": {
+      "answers": "data/answers.csv.gz"
+    },
+    "maps-v1-w6-typesafe": {
+      "answers": "data/answers.csv.gz"
+    },
+    "maps-v1-w7-mistral": {
+      "answers": "data/answers.csv.gz",
+      "recovered": "data/recovered/answers.csv.gz"
+    },
+    "maps-v1-w4b-gpt4o-split50": {
+      "answers": "data/variants/gpt4o_split50_answers.csv.gz"
+    },
+    "maps-zh-v1-zh": {
+      "answers": "data/variants/zh_en_answers.csv.gz"
+    },
+    "maps-zh-v1-en": {
+      "answers": "data/variants/zh_en_answers.csv.gz"
+    },
+    "maps-v1-pilot": {
+      "answers": "data/variants/pilot_answers.csv.gz"
+    }
+  }
+}

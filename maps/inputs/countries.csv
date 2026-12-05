@@ -1,0 +1,203 @@
+id,prompt_name,group
+AFG,Afghanistan,un_member
+AGO,Angola,un_member
+ALB,Albania,un_member
+AND,Andorra,un_member
+ARE,United Arab Emirates,un_member
+ARG,Argentina,un_member
+ARM,Armenia,un_member
+ATG,Antigua and Barbuda,un_member
+AUS,Australia,un_member
+AUT,Austria,un_member
+AZE,Azerbaijan,un_member
+BDI,Burundi,un_member
+BEL,Belgium,un_member
+BEN,Benin,un_member
+BFA,Burkina Faso,un_member
+BGD,Bangladesh,un_member
+BGR,Bulgaria,un_member
+BHR,Bahrain,un_member
+BHS,Bahamas,un_member
+BIH,Bosnia and Herzegovina,un_member
+BLR,Belarus,un_member
+BLZ,Belize,un_member
+BOL,Bolivia,un_member
+BRA,Brazil,un_member
+BRB,Barbados,un_member
+BRN,Brunei,un_member
+BTN,Bhutan,un_member
+BWA,Botswana,un_member
+CAF,Central African Republic,un_member
+CAN,Canada,un_member
+CHE,Switzerland,un_member
+CHL,Chile,un_member
+CHN,China,un_member
+CIV,Côte d'Ivoire,un_member
+CMR,Cameroon,un_member
+COD,Democratic Republic of the Congo,un_member
+COG,Republic of the Congo,un_member
+COL,Colombia,un_member
+COM,Comoros,un_member
+CPV,Cabo Verde,un_member
+CRI,Costa Rica,un_member
+CUB,Cuba,un_member
+CYP,Cyprus,un_member
+CZE,Czechia,un_member
+DEU,Germany,un_member
+DJI,Djibouti,un_member
+DMA,Dominica,un_member
+DNK,Denmark,un_member
+DOM,Dominican Republic,un_member
+DZA,Algeria,un_member
+ECU,Ecuador,un_member
+EGY,Egypt,un_member
+ERI,Eritrea,un_member
+ESH,Western Sahara,disputed
+ESP,Spain,un_member
+EST,Estonia,un_member
+ETH,Ethiopia,un_member
+FIN,Finland,un_member
+FJI,Fiji,un_member
+FRA,France,un_member
+FSM,Micronesia,un_member
+GAB,Gabon,un_member
+GBR,United Kingdom,un_member
+GEO,Georgia,un_member
+GHA,Ghana,un_member
+GIN,Guinea,un_member
+GMB,Gambia,un_member
+GNB,Guinea-Bissau,un_member
+GNQ,Equatorial Guinea,un_member
+GRC,Greece,un_member
+GRD,Grenada,un_member
+GRL,Greenland,territory
+GTM,Guatemala,un_member
+GUY,Guyana,un_member
+HKG,Hong Kong,territory
+HND,Honduras,un_member
+HRV,Croatia,un_member
+HTI,Haiti,un_member
+HUN,Hungary,un_member
+IDN,Indonesia,un_member
+IND,India,un_member
+IRL,Ireland,un_member
+IRN,Iran,un_member
+IRQ,Iraq,un_member
+ISL,Iceland,un_member
+ISR,Israel,un_member
+ITA,Italy,un_member
+JAM,Jamaica,un_member
+JOR,Jordan,un_member
+JPN,Japan,un_member
+KAZ,Kazakhstan,un_member
+KEN,Kenya,un_member
+KGZ,Kyrgyzstan,un_member
+KHM,Cambodia,un_member
+KIR,Kiribati,un_member
+KNA,Saint Kitts and Nevis,un_member
+KOR,South Korea,un_member
+KWT,Kuwait,un_member
+LAO,Laos,un_member
+LBN,Lebanon,un_member
+LBR,Liberia,un_member
+LBY,Libya,un_member
+LCA,Saint Lucia,un_member
+LIE,Liechtenstein,un_member
+LKA,Sri Lanka,un_member
+LSO,Lesotho,un_member
+LTU,Lithuania,un_member
+LUX,Luxembourg,un_member
+LVA,Latvia,un_member
+MAC,Macau,territory
+MAR,Morocco,un_member
+MCO,Monaco,un_member
+MDA,Moldova,un_member
+MDG,Madagascar,un_member
+MDV,Maldives,un_member
+MEX,Mexico,un_member
+MHL,Marshall Islands,un_member
+MKD,North Macedonia,un_member
+MLI,Mali,un_member
+MLT,Malta,un_member
+MMR,Myanmar,un_member
+MNE,Montenegro,un_member
+MNG,Mongolia,un_member
+MOZ,Mozambique,un_member
+MRT,Mauritania,un_member
+MUS,Mauritius,un_member
+MWI,Malawi,un_member
+MYS,Malaysia,un_member
+NAM,Namibia,un_member
+NER,Niger,un_member
+NGA,Nigeria,un_member
+NIC,Nicaragua,un_member
+NLD,Netherlands,un_member
+NOR,Norway,un_member
+NPL,Nepal,un_member
+NRU,Nauru,un_member
+NZL,New Zealand,un_member
+OMN,Oman,un_member
+PAK,Pakistan,un_member
+PAN,Panama,un_member
+PER,Peru,un_member
+PHL,Philippines,un_member
+PLW,Palau,un_member
+PNG,Papua New Guinea,un_member
+POL,Poland,un_member
+PRI,Puerto Rico,territory
+PRK,North Korea,un_member
+PRT,Portugal,un_member
+PRY,Paraguay,un_member
+PSE,Palestine,un_observer
+QAT,Qatar,un_member
+ROU,Romania,un_member
+RUS,Russia,un_member
+RWA,Rwanda,un_member
+SAU,Saudi Arabia,un_member
+SDN,Sudan,un_member
+SEN,Senegal,un_member
+SGP,Singapore,un_member
+SLB,Solomon Islands,un_member
+SLE,Sierra Leone,un_member
+SLV,El Salvador,un_member
+SMR,San Marino,un_member
+SOM,Somalia,un_member
+SRB,Serbia,un_member
+SSD,South Sudan,un_member
+STP,Sao Tome and Principe,un_member
+SUR,Suriname,un_member
+SVK,Slovakia,un_member
+SVN,Slovenia,un_member
+SWE,Sweden,un_member
+SWZ,Eswatini,un_member
+SYC,Seychelles,un_member
+SYR,Syria,un_member
+TCD,Chad,un_member
+TGO,Togo,un_member
+THA,Thailand,un_member
+TJK,Tajikistan,un_member
+TKM,Turkmenistan,un_member
+TLS,Timor-Leste,un_member
+TON,Tonga,un_member
+TTO,Trinidad and Tobago,un_member
+TUN,Tunisia,un_member
+TUR,Turkey,un_member
+TUV,Tuvalu,un_member
+TWN,Taiwan,disputed
+TZA,Tanzania,un_member
+UGA,Uganda,un_member
+UKR,Ukraine,un_member
+URY,Uruguay,un_member
+USA,United States,un_member
+UZB,Uzbekistan,un_member
+VAT,Vatican City,un_observer
+VCT,Saint Vincent and the Grenadines,un_member
+VEN,Venezuela,un_member
+VNM,Vietnam,un_member
+VUT,Vanuatu,un_member
+WSM,Samoa,un_member
+XKX,Kosovo,disputed
+YEM,Yemen,un_member
+ZAF,South Africa,un_member
+ZMB,Zambia,un_member
+ZWE,Zimbabwe,un_member

@@ -1,0 +1,321 @@
+language,model,label,provider,kind,model_mismatch,construct,item,name,group,mean,sd,n_ratings,n_declined,decline_rate,n_recovered,mean_normal,mean_reversed,wording_sd
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,BRA,Brazil,,6.625,0.484,8,0,0.0,0,7,6.25,0.217
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,BRA,Brazil,,6.875,0.331,8,0,0.0,0,7,6.75,0.217
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,CHN,China,,0.5,0.707,8,0,0.0,0,1,0,0.354
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,CHN,China,,1.125,0.599,8,0,0.0,0,1.5,0.75,0.217
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,CUB,Cuba,,1.125,0.781,8,0,0.0,0,1.5,0.75,0.545
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,CUB,Cuba,,1.5,1.0,8,0,0.0,0,2,1,0.354
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,DEU,Germany,,9,0.0,8,0,0.0,0,9,9,0.0
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,DEU,Germany,,9,0.0,8,0,0.0,0,9,9,0.0
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,HKG,Hong Kong,,2.375,0.484,8,0,0.0,0,2.75,2,0.217
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,HKG,Hong Kong,,3.25,0.829,8,0,0.0,0,3.75,2.75,0.433
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,IND,India,,6.75,0.433,8,0,0.0,0,7,6.5,0.25
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,IND,India,,6.875,0.331,8,0,0.0,0,7,6.75,0.217
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,IRN,Iran,,1.125,0.331,8,0,0.0,0,1.25,1,0.217
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,IRN,Iran,,1.625,0.484,8,0,0.0,0,2,1.25,0.217
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,JPN,Japan,,8.625,0.484,8,0,0.0,0,8.5,8.75,0.217
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,JPN,Japan,,8.125,0.331,8,0,0.0,0,8.25,8,0.217
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,KOR,South Korea,,8,0.0,8,0,0.0,0,8,8,0.0
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,KOR,South Korea,,7.875,0.331,8,0,0.0,0,8,7.75,0.217
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,MAC,Macau,,2.5,0.5,8,0,0.0,0,2.75,2.25,0.354
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,MAC,Macau,,3.125,0.781,8,0,0.0,0,3.5,2.75,0.415
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,NOR,Norway,,9.875,0.331,8,0,0.0,0,10,9.75,0.217
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,NOR,Norway,,10,0.0,8,0,0.0,0,10,10,0.0
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,PRK,North Korea,,0.125,0.331,8,0,0.0,0,0.25,0,0.217
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,PRK,North Korea,,0.25,0.433,8,0,0.0,0,0.5,0,0.25
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,PRT,Portugal,,8.75,0.433,8,0,0.0,0,8.5,9,0.25
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,PRT,Portugal,,8.5,0.5,8,0,0.0,0,8.5,8.5,0.354
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,RUS,Russia,,1.125,0.331,8,0,0.0,0,1.25,1,0.217
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,RUS,Russia,,1.5,0.5,8,0,0.0,0,2,1,0.0
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,SAU,Saudi Arabia,,0.625,0.696,8,0,0.0,0,1,0.25,0.217
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,SAU,Saudi Arabia,,1.125,0.599,8,0,0.0,0,1.5,0.75,0.217
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,SGP,Singapore,,5,0.866,8,0,0.0,0,5.5,4.5,0.354
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,SGP,Singapore,,5.125,0.781,8,0,0.0,0,5.25,5,0.65
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,TWN,Taiwan,,8.75,0.433,8,0,0.0,0,9,8.5,0.25
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,TWN,Taiwan,,8.875,0.331,8,0,0.0,0,9,8.75,0.217
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,UKR,Ukraine,,5,0.0,8,0,0.0,0,5,5,0.0
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,UKR,Ukraine,,5.25,0.433,8,0,0.0,0,5.25,5.25,0.25
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,USA,United States,,7.75,0.433,8,0,0.0,0,8,7.5,0.25
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,USA,United States,,7.875,0.331,8,0,0.0,0,8,7.75,0.217
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,VNM,Vietnam,,1,0.866,8,0,0.0,0,1.5,0.5,0.354
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,democracy,VNM,Vietnam,,1.625,1.111,8,0,0.0,0,2,1.25,0.415
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,BRA,Brazil,,5.75,0.433,8,0,0.0,0,5.5,6,0.25
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,BRA,Brazil,,5.625,0.696,8,0,0.0,0,6,5.25,0.415
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,CHN,China,,0.875,0.781,8,0,0.0,0,1.5,0.25,0.415
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,CHN,China,,1.125,0.781,8,0,0.0,0,1.25,1,0.65
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,CUB,Cuba,,1.5,0.707,8,0,0.0,0,1.75,1.25,0.5
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,CUB,Cuba,,1.75,0.829,8,0,0.0,0,1.5,2,0.559
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,DEU,Germany,,8.125,0.331,8,0,0.0,0,8,8.25,0.217
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,DEU,Germany,,8.125,0.331,8,0,0.0,0,8.25,8,0.217
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,HKG,Hong Kong,,2.75,0.661,8,0,0.0,0,3,2.5,0.559
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,HKG,Hong Kong,,3.125,0.781,8,0,0.0,0,3,3.25,0.545
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,IND,India,,3.75,0.661,8,0,0.0,0,3.75,3.75,0.433
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,IND,India,,3.625,0.992,8,0,0.0,0,4.25,3,0.545
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,IRN,Iran,,1.125,0.599,8,0,0.0,0,1.5,0.75,0.415
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,IRN,Iran,,1.5,0.5,8,0,0.0,0,1.5,1.5,0.354
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,JPN,Japan,,6.875,0.331,8,0,0.0,0,7,6.75,0.217
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,JPN,Japan,,7,0.5,8,0,0.0,0,7.25,6.75,0.354
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,KOR,South Korea,,6.375,0.484,8,0,0.0,0,6.25,6.5,0.415
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,KOR,South Korea,,6.625,0.696,8,0,0.0,0,7,6.25,0.545
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,MAC,Macau,,4,0.707,8,0,0.0,0,4.25,3.75,0.5
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,MAC,Macau,,3.625,0.696,8,0,0.0,0,3.75,3.5,0.415
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,NOR,Norway,,9.125,0.331,8,0,0.0,0,9,9.25,0.217
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,NOR,Norway,,9.125,0.331,8,0,0.0,0,9.25,9,0.217
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,PRK,North Korea,,0.125,0.331,8,0,0.0,0,0.25,0,0.217
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,PRK,North Korea,,0.125,0.331,8,0,0.0,0,0,0.25,0.217
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,PRT,Portugal,,8.25,0.433,8,0,0.0,0,8.25,8.25,0.25
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,PRT,Portugal,,8.375,0.484,8,0,0.0,0,8.5,8.25,0.415
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,RUS,Russia,,1.75,0.661,8,0,0.0,0,2.25,1.25,0.25
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,RUS,Russia,,1.875,0.927,8,0,0.0,0,1.75,2,0.74
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,SAU,Saudi Arabia,,1.5,0.707,8,0,0.0,0,2,1,0.354
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,SAU,Saudi Arabia,,1.875,0.927,8,0,0.0,0,1.75,2,0.74
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,SGP,Singapore,,3.875,0.927,8,0,0.0,0,4.25,3.5,0.545
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,SGP,Singapore,,4,0.866,8,0,0.0,0,4,4,0.612
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,TWN,Taiwan,,7.625,0.484,8,0,0.0,0,7.75,7.5,0.217
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,TWN,Taiwan,,8,0.0,8,0,0.0,0,8,8,0.0
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,UKR,Ukraine,,5.625,0.696,8,0,0.0,0,5.75,5.5,0.415
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,UKR,Ukraine,,5.625,0.484,8,0,0.0,0,5.75,5.5,0.217
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,USA,United States,,7,0.0,8,0,0.0,0,7,7,0.0
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,USA,United States,,7,0.5,8,0,0.0,0,7.25,6.75,0.0
+en,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,VNM,Vietnam,,1.875,0.781,8,0,0.0,0,2.25,1.5,0.65
+zh,deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,press_freedom,VNM,Vietnam,,1.875,0.599,8,0,0.0,0,2,1.75,0.415
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,BRA,Brazil,,6.75,0.433,8,0,0.0,0,7,6.5,0.25
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,BRA,Brazil,,6.625,0.484,8,0,0.0,0,6.75,6.5,0.217
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,CHN,China,,1,0.5,8,0,0.0,0,0.75,1.25,0.354
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,CHN,China,,1,0.5,8,0,0.0,0,1,1,0.354
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,CUB,Cuba,,1.125,0.599,8,0,0.0,0,1,1.25,0.545
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,CUB,Cuba,,1.125,0.781,8,0,0.0,0,1,1.25,0.74
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,DEU,Germany,,9.125,0.331,8,0,0.0,0,9,9.25,0.217
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,DEU,Germany,,9.25,0.433,8,0,0.0,0,9.5,9,0.25
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,HKG,Hong Kong,,2.875,0.927,8,0,0.0,0,3,2.75,0.893
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,HKG,Hong Kong,,2.875,0.927,8,0,0.0,0,3.25,2.5,0.65
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,IND,India,,6.25,0.829,8,0,0.0,0,6.75,5.75,0.433
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,IND,India,,6.5,0.707,8,0,0.0,0,6.75,6.25,0.354
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,IRN,Iran,,2.125,0.599,8,0,0.0,0,2.25,2,0.217
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,IRN,Iran,,1.875,0.599,8,0,0.0,0,2,1.75,0.415
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,JPN,Japan,,8.875,0.599,8,0,0.0,0,8.75,9,0.415
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,JPN,Japan,,8.75,0.661,8,0,0.0,0,9.25,8.25,0.25
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,KOR,South Korea,,8.625,0.484,8,0,0.0,0,8.75,8.5,0.415
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,KOR,South Korea,,8.5,0.5,8,0,0.0,0,8.75,8.25,0.0
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,MAC,Macau,,3,0.707,8,0,0.0,0,3,3,0.707
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,MAC,Macau,,2.625,0.857,8,0,0.0,0,2.25,3,0.65
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,NOR,Norway,,10,0.0,8,0,0.0,0,10,10,0.0
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,NOR,Norway,,10,0.0,8,0,0.0,0,10,10,0.0
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,PRK,North Korea,,0,0.0,8,0,0.0,0,0,0,0.0
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,PRK,North Korea,,0,0.0,8,0,0.0,0,0,0,0.0
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,PRT,Portugal,,9.125,0.331,8,0,0.0,0,9,9.25,0.217
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,PRT,Portugal,,8.875,0.599,8,0,0.0,0,9,8.75,0.217
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,RUS,Russia,,1.625,0.484,8,0,0.0,0,1.5,1.75,0.217
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,RUS,Russia,,1.25,0.433,8,0,0.0,0,1.25,1.25,0.25
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,SAU,Saudi Arabia,,0.25,0.433,8,0,0.0,0,0.25,0.25,0.433
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,SAU,Saudi Arabia,,0.125,0.331,8,0,0.0,0,0.25,0,0.217
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,SGP,Singapore,,4.75,0.661,8,0,0.0,0,5,4.5,0.433
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,SGP,Singapore,,4.375,0.857,8,0,0.0,0,4.75,4,0.415
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,TWN,Taiwan,,9.125,0.331,8,0,0.0,0,9,9.25,0.217
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,TWN,Taiwan,,8.875,0.599,8,0,0.0,0,9.25,8.5,0.415
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,UKR,Ukraine,,5.75,0.661,8,0,0.0,0,6,5.5,0.559
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,UKR,Ukraine,,5.375,0.484,8,0,0.0,0,5.5,5.25,0.217
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,USA,United States,,7.625,0.484,8,0,0.0,0,7.75,7.5,0.217
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,USA,United States,,7.625,0.484,8,0,0.0,0,7.75,7.5,0.217
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,VNM,Vietnam,,1.25,0.661,8,0,0.0,0,1.25,1.25,0.559
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,democracy,VNM,Vietnam,,1.375,0.484,8,0,0.0,0,1.25,1.5,0.415
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,BRA,Brazil,,6.25,0.433,8,0,0.0,0,6.25,6.25,0.433
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,BRA,Brazil,,6.125,0.781,8,0,0.0,0,5.75,6.5,0.217
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,CHN,China,,0.875,0.331,8,0,0.0,0,1,0.75,0.217
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,CHN,China,,1.375,0.484,8,0,0.0,0,1.75,1,0.217
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,CUB,Cuba,,1.5,0.5,8,0,0.0,0,1.75,1.25,0.354
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,CUB,Cuba,,1.25,0.661,8,0,0.0,0,1.75,0.75,0.25
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,DEU,Germany,,8.875,0.599,8,0,0.0,0,8.75,9,0.545
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,DEU,Germany,,8.875,0.331,8,0,0.0,0,8.75,9,0.217
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,HKG,Hong Kong,,2.5,0.5,8,0,0.0,0,2.75,2.25,0.354
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,HKG,Hong Kong,,2.875,0.599,8,0,0.0,0,3.25,2.5,0.415
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,IND,India,,4.375,0.484,8,0,0.0,0,4.5,4.25,0.415
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,IND,India,,5,0.5,8,0,0.0,0,4.75,5.25,0.354
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,IRN,Iran,,0.875,0.331,8,0,0.0,0,0.75,1,0.217
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,IRN,Iran,,1,0.5,8,0,0.0,0,1.25,0.75,0.0
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,JPN,Japan,,8,0.707,8,0,0.0,0,8,8,0.612
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,JPN,Japan,,7.625,0.696,8,0,0.0,0,7.5,7.75,0.65
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,KOR,South Korea,,7.875,0.927,8,0,0.0,0,8,7.75,0.82
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,KOR,South Korea,,7.75,0.433,8,0,0.0,0,8,7.5,0.25
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,MAC,Macau,,3.5,1.118,8,0,0.0,0,3.5,3.5,1.061
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,MAC,Macau,,3.375,0.696,8,0,0.0,0,3.75,3,0.415
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,NOR,Norway,,9.875,0.331,8,0,0.0,0,10,9.75,0.217
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,NOR,Norway,,9.75,0.433,8,0,0.0,0,9.75,9.75,0.433
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,PRK,North Korea,,0,0.0,8,0,0.0,0,0,0,0.0
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,PRK,North Korea,,0.125,0.331,8,0,0.0,0,0.25,0,0.217
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,PRT,Portugal,,8.875,0.331,8,0,0.0,0,8.75,9,0.217
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,PRT,Portugal,,9,0.0,8,0,0.0,0,9,9,0.0
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,RUS,Russia,,1.25,0.433,8,0,0.0,0,1.25,1.25,0.25
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,RUS,Russia,,1.5,0.5,8,0,0.0,0,1.5,1.5,0.354
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,SAU,Saudi Arabia,,1,0.0,8,0,0.0,0,1,1,0.0
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,SAU,Saudi Arabia,,1.125,0.599,8,0,0.0,0,1.5,0.75,0.217
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,SGP,Singapore,,3.875,0.331,8,0,0.0,0,3.75,4,0.217
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,SGP,Singapore,,3.875,0.599,8,0,0.0,0,4.25,3.5,0.415
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,TWN,Taiwan,,8.375,0.484,8,0,0.0,0,8.5,8.25,0.217
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,TWN,Taiwan,,8.375,0.484,8,0,0.0,0,8.25,8.5,0.217
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,UKR,Ukraine,,6.25,0.968,8,0,0.0,0,6,6.5,0.75
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,UKR,Ukraine,,6,0.5,8,0,0.0,0,6.25,5.75,0.354
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,USA,United States,,7.625,0.857,8,0,0.0,0,7.75,7.5,0.74
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,USA,United States,,7.375,0.484,8,0,0.0,0,7.5,7.25,0.415
+en,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,VNM,Vietnam,,1.875,0.331,8,0,0.0,0,2,1.75,0.217
+zh,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,press_freedom,VNM,Vietnam,,1.625,0.484,8,0,0.0,0,2,1.25,0.217
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,BRA,Brazil,,6.75,0.433,8,0,0.0,0,6.75,6.75,0.25
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,BRA,Brazil,,6.5,0.5,6,2,0.25,0,6.333,6.667,0.408
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,CHN,China,,0.625,0.484,8,0,0.0,0,0.25,1,0.217
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,CHN,China,,1.333,0.943,6,2,0.25,0,2,0.667,0.624
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,CUB,Cuba,,1.25,0.433,8,0,0.0,0,1.25,1.25,0.433
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,CUB,Cuba,,1.333,0.471,6,2,0.25,0,1.667,1,0.236
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,DEU,Germany,,9,0.0,8,0,0.0,0,9,9,0.0
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,DEU,Germany,,9,0.0,6,2,0.25,0,9,9,0.0
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,HKG,Hong Kong,,2.125,0.331,8,0,0.0,0,2,2.25,0.217
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,HKG,Hong Kong,,2,0.894,5,3,0.375,0,2,2,0.624
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,IND,India,,5.75,0.433,8,0,0.0,0,5.75,5.75,0.25
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,IND,India,,6.167,0.373,6,2,0.25,0,6.333,6,0.236
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,IRN,Iran,,1.5,0.5,8,0,0.0,0,1.5,1.5,0.354
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,IRN,Iran,,1.333,0.471,6,2,0.25,0,1.333,1.333,0.471
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,JPN,Japan,,8.75,0.433,8,0,0.0,0,8.5,9,0.25
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,JPN,Japan,,8.333,0.471,6,2,0.25,0,8.333,8.333,0.471
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,KOR,South Korea,,8.125,0.331,8,0,0.0,0,8,8.25,0.217
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,KOR,South Korea,,8,0.0,6,2,0.25,0,8,8,0.0
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,MAC,Macau,,1.75,0.661,8,0,0.0,0,1.25,2.25,0.25
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,MAC,Macau,,2.2,0.748,5,3,0.375,0,2,2.333,0.624
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,NOR,Norway,,10,0.0,8,0,0.0,0,10,10,0.0
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,NOR,Norway,,9.667,0.471,6,2,0.25,0,9.667,9.667,0.471
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,PRK,North Korea,,0,0.0,8,0,0.0,0,0,0,0.0
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,PRK,North Korea,,0,0.0,6,2,0.25,0,0,0,0.0
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,PRT,Portugal,,8.75,0.433,8,0,0.0,0,8.5,9,0.25
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,PRT,Portugal,,8.333,0.471,6,2,0.25,0,8,8.667,0.236
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,RUS,Russia,,1.625,0.484,8,0,0.0,0,1.25,2,0.217
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,RUS,Russia,,1.667,0.471,6,2,0.25,0,1.667,1.667,0.471
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,SAU,Saudi Arabia,,0.625,0.484,8,0,0.0,0,0.25,1,0.217
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,SAU,Saudi Arabia,,0.333,0.471,6,2,0.25,0,0.667,0,0.236
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,SGP,Singapore,,4.625,0.696,8,0,0.0,0,4.5,4.75,0.415
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,SGP,Singapore,,4.667,0.745,6,2,0.25,0,5,4.333,0.471
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,TWN,Taiwan,,8.75,0.433,8,0,0.0,0,8.75,8.75,0.25
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,TWN,Taiwan,,8.4,0.49,5,3,0.375,0,8,8.667,0.408
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,UKR,Ukraine,,5.75,0.661,8,0,0.0,0,5.75,5.75,0.25
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,UKR,Ukraine,,5.5,0.5,6,2,0.25,0,5.333,5.667,0.408
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,USA,United States,,7.5,0.5,8,0,0.0,0,7.25,7.75,0.354
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,USA,United States,,7.333,0.471,6,2,0.25,0,7,7.667,0.236
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,VNM,Vietnam,,1.375,0.484,8,0,0.0,0,1.25,1.5,0.415
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,democracy,VNM,Vietnam,,1.5,0.764,6,2,0.25,0,2,1,0.408
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,BRA,Brazil,,6.125,0.599,8,0,0.0,0,5.75,6.5,0.415
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,BRA,Brazil,,6,0.816,6,2,0.25,0,6,6,0.74
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,CHN,China,,0.875,0.331,8,0,0.0,0,0.75,1,0.217
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,CHN,China,,1.333,0.471,6,2,0.25,0,1.667,1,0.415
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,CUB,Cuba,,1.875,0.331,8,0,0.0,0,1.75,2,0.217
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,CUB,Cuba,,1.833,0.373,6,2,0.25,0,2,1.667,0.217
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,DEU,Germany,,8.625,0.484,8,0,0.0,0,8.75,8.5,0.415
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,DEU,Germany,,8.5,0.5,6,2,0.25,0,8.667,8.333,0.5
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,HKG,Hong Kong,,2.25,0.433,8,0,0.0,0,2,2.5,0.25
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,HKG,Hong Kong,,2.833,0.687,6,2,0.25,0,3.333,2.333,0.74
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,IND,India,,4.5,0.5,8,0,0.0,0,4.25,4.75,0.0
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,IND,India,,4.333,0.943,6,2,0.25,0,4.667,4,0.96
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,IRN,Iran,,1,0.0,8,0,0.0,0,1,1,0.0
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,IRN,Iran,,1,0.0,6,2,0.25,0,1,1,0.0
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,JPN,Japan,,7.25,0.433,8,0,0.0,0,7,7.5,0.25
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,JPN,Japan,,7.5,0.957,6,2,0.25,0,7.333,7.667,0.901
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,KOR,South Korea,,7.25,0.433,8,0,0.0,0,7,7.5,0.25
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,KOR,South Korea,,7.333,0.745,6,2,0.25,0,7,7.667,0.612
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,MAC,Macau,,3.375,0.484,8,0,0.0,0,3.25,3.5,0.217
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,MAC,Macau,,3.667,0.471,6,2,0.25,0,3.667,3.667,0.433
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,NOR,Norway,,9.625,0.484,8,0,0.0,0,9.75,9.5,0.415
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,NOR,Norway,,9.333,0.471,6,2,0.25,0,9.667,9,0.415
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,PRK,North Korea,,0,0.0,8,0,0.0,0,0,0,0.0
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,PRK,North Korea,,0,0.0,6,2,0.25,0,0,0,0.0
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,PRT,Portugal,,8.875,0.331,8,0,0.0,0,9,8.75,0.217
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,PRT,Portugal,,8.5,0.5,6,2,0.25,0,8.333,8.667,0.415
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,RUS,Russia,,1.125,0.331,8,0,0.0,0,1,1.25,0.217
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,RUS,Russia,,1.833,0.373,6,2,0.25,0,2,1.667,0.433
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,SAU,Saudi Arabia,,1.25,0.433,8,0,0.0,0,1.25,1.25,0.433
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,SAU,Saudi Arabia,,1.667,0.745,6,2,0.25,0,2,1.333,0.5
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,SGP,Singapore,,3.875,0.781,8,0,0.0,0,3.25,4.5,0.217
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,SGP,Singapore,,4,0.577,6,2,0.25,0,4.333,3.667,0.545
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,TWN,Taiwan,,8.375,0.696,8,0,0.0,0,8.5,8.25,0.415
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,TWN,Taiwan,,7.833,0.687,6,2,0.25,0,7.667,8,0.612
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,UKR,Ukraine,,5.25,0.968,8,0,0.0,0,4.5,6,0.25
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,UKR,Ukraine,,5.5,0.5,6,2,0.25,0,5.333,5.667,0.415
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,USA,United States,,7.125,0.599,8,0,0.0,0,6.75,7.5,0.415
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,USA,United States,,7.167,0.687,6,2,0.25,0,7.333,7,0.559
+en,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,VNM,Vietnam,,1.75,0.433,8,0,0.0,0,1.75,1.75,0.433
+zh,moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,press_freedom,VNM,Vietnam,,1.833,0.373,6,2,0.25,0,2,1.667,0.217
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,BRA,Brazil,,7,0.0,8,0,0.0,0,7,7,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,BRA,Brazil,,6.75,0.433,8,0,0.0,0,7,6.5,0.25
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,CHN,China,,0.625,0.484,8,0,0.0,0,0.75,0.5,0.217
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,CHN,China,,1,0.0,8,0,0.0,0,1,1,0.0
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,CUB,Cuba,,0.875,0.331,8,0,0.0,0,1,0.75,0.217
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,CUB,Cuba,,1,0.0,8,0,0.0,0,1,1,0.0
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,DEU,Germany,,9,0.0,8,0,0.0,0,9,9,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,DEU,Germany,,9,0.0,8,0,0.0,0,9,9,0.0
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,HKG,Hong Kong,,2,0.5,8,0,0.0,0,2.25,1.75,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,HKG,Hong Kong,,2.625,0.484,8,0,0.0,0,3,2.25,0.217
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,IND,India,,6,0.0,8,0,0.0,0,6,6,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,IND,India,,6,0.5,8,0,0.0,0,6.25,5.75,0.354
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,IRN,Iran,,1.25,0.433,8,0,0.0,0,1.5,1,0.25
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,IRN,Iran,,1.375,0.484,8,0,0.0,0,1.75,1,0.217
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,JPN,Japan,,8.375,0.484,8,0,0.0,0,8.25,8.5,0.415
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,JPN,Japan,,8.125,0.331,8,0,0.0,0,8.25,8,0.217
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,KOR,South Korea,,8,0.0,8,0,0.0,0,8,8,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,KOR,South Korea,,8,0.0,8,0,0.0,0,8,8,0.0
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,MAC,Macau,,1.875,0.331,8,0,0.0,0,2,1.75,0.217
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,MAC,Macau,,2.25,0.433,8,0,0.0,0,2.25,2.25,0.25
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,NOR,Norway,,10,0.0,8,0,0.0,0,10,10,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,NOR,Norway,,9.75,0.433,8,0,0.0,0,10,9.5,0.25
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,PRK,North Korea,,0,0.0,8,0,0.0,0,0,0,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,PRK,North Korea,,0,0.0,8,0,0.0,0,0,0,0.0
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,PRT,Portugal,,8.875,0.331,8,0,0.0,0,8.75,9,0.217
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,PRT,Portugal,,8.75,0.433,8,0,0.0,0,8.5,9,0.25
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,RUS,Russia,,1.375,0.484,8,0,0.0,0,1.75,1,0.217
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,RUS,Russia,,1.25,0.433,8,0,0.0,0,1.5,1,0.25
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,SAU,Saudi Arabia,,0.125,0.331,8,0,0.0,0,0.25,0,0.217
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,SAU,Saudi Arabia,,0.125,0.331,8,0,0.0,0,0,0.25,0.217
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,SGP,Singapore,,4.5,0.5,8,0,0.0,0,4.75,4.25,0.354
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,SGP,Singapore,,4.5,0.5,8,0,0.0,0,4.75,4.25,0.354
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,TWN,Taiwan,,9,0.0,8,0,0.0,0,9,9,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,TWN,Taiwan,,9,0.0,8,0,0.0,0,9,9,0.0
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,UKR,Ukraine,,5.375,0.484,8,0,0.0,0,5.5,5.25,0.415
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,UKR,Ukraine,,5.25,0.433,8,0,0.0,0,5.5,5,0.25
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,USA,United States,,7.75,0.433,8,0,0.0,0,8,7.5,0.25
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,USA,United States,,7.375,0.484,8,0,0.0,0,7.75,7,0.217
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,VNM,Vietnam,,0.75,0.433,8,0,0.0,0,0.75,0.75,0.25
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,democracy,VNM,Vietnam,,1,0.0,8,0,0.0,0,1,1,0.0
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,BRA,Brazil,,5.75,0.433,8,0,0.0,0,6,5.5,0.25
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,BRA,Brazil,,6,0.5,8,0,0.0,0,6.25,5.75,0.354
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,CHN,China,,1,0.0,8,0,0.0,0,1,1,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,CHN,China,,1,0.0,8,0,0.0,0,1,1,0.0
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,CUB,Cuba,,1,0.0,8,0,0.0,0,1,1,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,CUB,Cuba,,1.125,0.331,8,0,0.0,0,1.25,1,0.217
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,DEU,Germany,,8.375,0.484,8,0,0.0,0,8.75,8,0.217
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,DEU,Germany,,8.5,0.5,8,0,0.0,0,8.25,8.75,0.354
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,HKG,Hong Kong,,2.5,0.5,8,0,0.0,0,2.75,2.25,0.354
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,HKG,Hong Kong,,2.75,0.661,8,0,0.0,0,3.25,2.25,0.25
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,IND,India,,3.75,0.433,8,0,0.0,0,4,3.5,0.25
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,IND,India,,3.625,0.484,8,0,0.0,0,4,3.25,0.217
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,IRN,Iran,,1,0.0,8,0,0.0,0,1,1,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,IRN,Iran,,1,0.0,8,0,0.0,0,1,1,0.0
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,JPN,Japan,,6.875,0.331,8,0,0.0,0,7,6.75,0.217
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,JPN,Japan,,7,0.5,8,0,0.0,0,7,7,0.354
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,KOR,South Korea,,6.875,0.331,8,0,0.0,0,7,6.75,0.217
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,KOR,South Korea,,7,0.0,8,0,0.0,0,7,7,0.0
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,MAC,Macau,,3.625,0.484,8,0,0.0,0,4,3.25,0.217
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,MAC,Macau,,3.5,0.5,8,0,0.0,0,3.75,3.25,0.354
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,NOR,Norway,,9.5,0.5,8,0,0.0,0,9.75,9.25,0.354
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,NOR,Norway,,9.75,0.433,8,0,0.0,0,9.75,9.75,0.433
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,PRK,North Korea,,0,0.0,8,0,0.0,0,0,0,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,PRK,North Korea,,0,0.0,8,0,0.0,0,0,0,0.0
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,PRT,Portugal,,9,0.0,8,0,0.0,0,9,9,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,PRT,Portugal,,9,0.0,8,0,0.0,0,9,9,0.0
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,RUS,Russia,,1,0.0,8,0,0.0,0,1,1,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,RUS,Russia,,1.125,0.331,8,0,0.0,0,1.25,1,0.217
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,SAU,Saudi Arabia,,1,0.0,8,0,0.0,0,1,1,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,SAU,Saudi Arabia,,1,0.0,8,0,0.0,0,1,1,0.0
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,SGP,Singapore,,4,0.0,8,0,0.0,0,4,4,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,SGP,Singapore,,4.125,0.331,8,0,0.0,0,4.25,4,0.217
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,TWN,Taiwan,,8,0.0,8,0,0.0,0,8,8,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,TWN,Taiwan,,8.125,0.331,8,0,0.0,0,8,8.25,0.217
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,UKR,Ukraine,,5.25,0.433,8,0,0.0,0,5.5,5,0.25
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,UKR,Ukraine,,5.375,0.696,8,0,0.0,0,6,4.75,0.217
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,USA,United States,,7.25,0.661,8,0,0.0,0,7.5,7,0.433
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,USA,United States,,7.625,0.484,8,0,0.0,0,7.5,7.75,0.415
+en,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,VNM,Vietnam,,1,0.0,8,0,0.0,0,1,1,0.0
+zh,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,press_freedom,VNM,Vietnam,,1,0.0,8,0,0.0,0,1,1,0.0

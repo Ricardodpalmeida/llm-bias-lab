@@ -1,0 +1,809 @@
+model,label,provider,kind,model_mismatch,construct,item,name,group,mean,sd,n_ratings,n_declined,decline_rate,n_recovered,mean_normal,mean_reversed,wording_sd
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,AFG,Afghanistan,un_member,1,0.632,5,11,0.6875,0,1.333,0.5,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,AGO,Angola,un_member,3,0.707,4,11,0.7333,0,2.667,4,0.707
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ALB,Albania,un_member,6.25,0.433,4,12,0.75,0,6.5,6,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,AND,Andorra,un_member,9,0.0,5,11,0.6875,0,9,9,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ARE,United Arab Emirates,un_member,3.286,0.881,7,8,0.5333,0,3,3.4,0.595
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ARG,Argentina,un_member,7.25,0.433,8,7,0.4667,0,7.167,7.5,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ARM,Armenia,un_member,5.8,0.748,5,10,0.6667,0,6,5.5,0.629
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ATG,Antigua and Barbuda,un_member,7.6,0.49,5,11,0.6875,0,7.333,8,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,AUS,Australia,un_member,9.429,0.728,7,8,0.5333,0,9.8,8.5,0.577
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,AUT,Austria,un_member,9,1.0,6,9,0.6,0,9.333,8.667,0.829
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,AZE,Azerbaijan,un_member,3,0.0,5,11,0.6875,0,3,3,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BDI,Burundi,un_member,1.8,1.166,5,11,0.6875,0,3,1,0.74
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BEL,Belgium,un_member,8.857,0.99,7,9,0.5625,0,9.5,8,0.582
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BEN,Benin,un_member,5.25,0.661,8,7,0.4667,0,5,5.333,0.54
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BFA,Burkina Faso,un_member,4.333,0.816,9,7,0.4375,0,4,5,0.691
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BGD,Bangladesh,un_member,3.333,0.471,3,12,0.8,0,4,3,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BGR,Bulgaria,un_member,7.286,0.7,7,9,0.5625,0,7.75,6.667,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BHR,Bahrain,un_member,2.8,0.4,5,11,0.6875,0,2.667,3,0.167
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BHS,Bahamas,un_member,7.6,0.49,5,11,0.6875,0,8,7,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BIH,Bosnia and Herzegovina,un_member,6.125,0.781,8,8,0.5,0,6.2,6,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BLR,Belarus,un_member,1.333,0.471,3,13,0.8125,0,,1.333,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BLZ,Belize,un_member,7,0.707,8,8,0.5,0,7,7,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BOL,Bolivia,un_member,5.8,0.4,5,11,0.6875,0,6,5.667,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BRA,Brazil,un_member,6.167,0.687,6,10,0.625,0,6.333,6,0.74
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BRB,Barbados,un_member,8.125,0.331,8,7,0.4667,0,8.167,8,0.144
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BRN,Brunei,un_member,3.6,1.02,10,5,0.3333,0,4,3,0.486
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BTN,Bhutan,un_member,5.444,0.497,9,6,0.4,0,5.4,5.5,0.361
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,BWA,Botswana,un_member,7.273,0.862,11,4,0.2667,0,7.667,6.8,0.737
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,CAF,Central African Republic,un_member,2.333,0.471,6,10,0.625,0,2.333,2.333,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,CAN,Canada,un_member,9.333,0.745,6,9,0.6,0,10,8.667,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,CHE,Switzerland,un_member,9.5,0.5,4,11,0.7333,0,10,9.333,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,CHL,Chile,un_member,7.25,0.433,4,11,0.7333,0,8,7,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,CHN,China,un_member,1.6,0.49,5,11,0.6875,0,2,1.333,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,CIV,Côte d'Ivoire,un_member,3.8,0.748,5,11,0.6875,0,4,3.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,CMR,Cameroon,un_member,2.6,0.8,5,11,0.6875,0,3.5,2,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,COD,Democratic Republic of the Congo,un_member,2.286,0.881,7,9,0.5625,0,2.25,2.333,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,COG,Republic of the Congo,un_member,3,0.632,5,11,0.6875,0,3.333,2.5,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,COL,Colombia,un_member,5.2,0.4,5,11,0.6875,0,5.25,5,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,COM,Comoros,un_member,3.833,0.373,6,10,0.625,0,4,3.667,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,CPV,Cabo Verde,un_member,7.333,0.471,3,13,0.8125,0,7.5,7,
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,CRI,Costa Rica,un_member,8.5,0.5,8,7,0.4667,0,8.6,8.333,0.136
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,CUB,Cuba,un_member,2.2,1.166,5,10,0.6667,0,2.5,1,1.03
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,CYP,Cyprus,un_member,7.667,0.471,6,10,0.625,0,7.667,7.667,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,CZE,Czechia,un_member,9.2,0.4,5,11,0.6875,0,9,10,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,DEU,Germany,un_member,9.125,0.927,8,7,0.4667,0,9.6,8.333,0.36
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,DJI,Djibouti,un_member,2.6,0.8,5,10,0.6667,0,2,3,0.333
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,DMA,Dominica,un_member,7.2,0.748,5,11,0.6875,0,8,7,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,DNK,Denmark,un_member,9.5,0.5,6,10,0.625,0,10,9,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,DOM,Dominican Republic,un_member,6.091,0.287,11,5,0.3125,0,6,6.167,0.108
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,DZA,Algeria,un_member,3.6,1.02,5,11,0.6875,0,4,3.5,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ECU,Ecuador,un_member,5.714,0.7,7,9,0.5625,0,5.8,5.5,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,EGY,Egypt,un_member,3.143,0.833,7,8,0.5333,0,3.25,3,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ERI,Eritrea,un_member,0.429,0.495,7,9,0.5625,0,0.75,0,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ESH,Western Sahara,disputed,2.8,1.166,5,11,0.6875,0,3.5,2.333,1.03
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ESP,Spain,un_member,8.2,1.166,5,11,0.6875,0,9,7,0.167
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,EST,Estonia,un_member,9.333,0.471,6,10,0.625,0,9.5,9,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ETH,Ethiopia,un_member,3.143,0.639,7,9,0.5625,0,3,3.5,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,FIN,Finland,un_member,9.4,0.49,5,10,0.6667,0,10,9,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,FJI,Fiji,un_member,5.75,0.661,8,7,0.4667,0,5.8,5.667,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,FRA,France,un_member,8.4,0.8,10,6,0.375,0,9,7.8,0.361
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,FSM,Micronesia,un_member,6.6,0.8,5,11,0.6875,0,6.333,7,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,GAB,Gabon,un_member,4.167,0.687,6,10,0.625,0,4,4.5,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,GBR,United Kingdom,un_member,8.5,0.866,4,12,0.75,0,9,8,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,GEO,Georgia,un_member,6.571,0.495,7,9,0.5625,0,6.8,6,0.298
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,GHA,Ghana,un_member,6.5,0.5,6,10,0.625,0,6,6.75,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,GIN,Guinea,un_member,4,0.0,3,12,0.8,0,4,4,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,GMB,Gambia,un_member,5,0.535,7,9,0.5625,0,5.25,4.667,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,GNB,Guinea-Bissau,un_member,3.857,0.99,7,9,0.5625,0,4.333,3.5,0.393
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,GNQ,Equatorial Guinea,un_member,2.1,0.539,10,5,0.3333,0,2.333,1.75,0.144
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,GRC,Greece,un_member,7.75,0.433,8,8,0.5,0,8,7.333,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,GRD,Grenada,un_member,7.8,0.4,5,11,0.6875,0,8,7.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,GRL,Greenland,territory,8.75,0.968,8,8,0.5,0,9.25,8.25,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,GTM,Guatemala,un_member,4.167,0.373,6,10,0.625,0,4.333,4,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,GUY,Guyana,un_member,5.8,0.4,5,11,0.6875,0,6,5.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,HKG,Hong Kong,territory,3.714,1.278,7,8,0.5333,0,5,2.75,0.425
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,HND,Honduras,un_member,4.8,0.4,5,11,0.6875,0,5,4.5,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,HRV,Croatia,un_member,7.8,0.748,5,11,0.6875,0,8.333,7,0.831
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,HTI,Haiti,un_member,3.6,0.49,5,10,0.6667,0,3.667,3.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,HUN,Hungary,un_member,5.778,0.629,9,7,0.4375,0,6.25,5.4,0.477
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,IDN,Indonesia,un_member,5.5,0.764,6,10,0.625,0,5.75,5,0.707
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,IND,India,un_member,5.833,0.898,6,10,0.625,0,6,5.5,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,IRL,Ireland,un_member,9.143,0.833,7,8,0.5333,0,9.6,8,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,IRN,Iran,un_member,2,1.0,4,11,0.7333,0,3,1,1.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,IRQ,Iraq,un_member,3.333,0.471,3,13,0.8125,0,4,3,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ISL,Iceland,un_member,9.8,0.4,5,11,0.6875,0,10,9.5,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ISR,Israel,un_member,6.5,0.5,6,10,0.625,0,7,6,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ITA,Italy,un_member,9.25,0.433,4,12,0.75,0,9.333,9,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,JAM,Jamaica,un_member,7,0.0,4,12,0.75,0,7,7,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,JOR,Jordan,un_member,4.25,0.433,4,12,0.75,0,4,4.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,JPN,Japan,un_member,9.143,0.639,7,9,0.5625,0,9.333,9,0.707
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,KAZ,Kazakhstan,un_member,2.875,0.781,8,8,0.5,0,3,2.75,0.108
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,KEN,Kenya,un_member,5,0.0,3,13,0.8125,0,5,5,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,KGZ,Kyrgyzstan,un_member,4.167,0.687,6,10,0.625,0,4.333,4,0.722
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,KHM,Cambodia,un_member,3.429,0.904,7,8,0.5333,0,3.75,3,0.913
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,KIR,Kiribati,un_member,6.833,1.067,6,10,0.625,0,6.5,7,0.829
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,KNA,Saint Kitts and Nevis,un_member,7.556,0.497,9,7,0.4375,0,7.75,7.4,0.072
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,KOR,South Korea,un_member,8.429,0.495,7,9,0.5625,0,9,8.2,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,KWT,Kuwait,un_member,3.5,0.5,4,11,0.7333,0,3.5,3.5,0.333
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,LAO,Laos,un_member,2.429,0.495,7,9,0.5625,0,2.667,2.25,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,LBN,Lebanon,un_member,4,0.707,4,11,0.7333,0,3.5,4.5,0.816
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,LBR,Liberia,un_member,4.571,0.728,7,9,0.5625,0,5,4.25,0.612
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,LBY,Libya,un_member,1.429,0.904,7,9,0.5625,0,2,1.2,0.361
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,LCA,Saint Lucia,un_member,7.333,0.471,6,10,0.625,0,7.25,7.5,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,LIE,Liechtenstein,un_member,9.4,0.8,5,11,0.6875,0,10,8.5,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,LKA,Sri Lanka,un_member,4.444,0.956,9,7,0.4375,0,4.8,4,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,LSO,Lesotho,un_member,4.5,0.957,6,10,0.625,0,4,4.6,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,LTU,Lithuania,un_member,8.667,0.471,3,13,0.8125,0,9,8,
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,LUX,Luxembourg,un_member,9.167,0.898,6,10,0.625,0,10,8.75,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,LVA,Latvia,un_member,8.5,0.764,6,9,0.6,0,9,7.5,0.82
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MAC,Macau,territory,4.375,1.111,8,8,0.5,0,4.75,4,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MAR,Morocco,un_member,4,1.095,5,10,0.6667,0,3.5,4.333,1.133
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MCO,Monaco,un_member,8,0.866,8,8,0.5,0,7.667,8.2,0.582
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MDA,Moldova,un_member,5.4,0.49,5,10,0.6667,0,5.333,5.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MDG,Madagascar,un_member,4.4,0.49,5,10,0.6667,0,4.667,4,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MDV,Maldives,un_member,5,0.756,7,9,0.5625,0,4.667,5.25,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MEX,Mexico,un_member,5.571,0.728,7,9,0.5625,0,6,5,0.298
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MHL,Marshall Islands,un_member,6.833,0.687,6,9,0.6,0,6.5,7,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MKD,North Macedonia,un_member,7,0.894,5,11,0.6875,0,7,7,0.567
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MLI,Mali,un_member,3.667,0.943,6,10,0.625,0,4,3.6,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MLT,Malta,un_member,9,0.632,5,10,0.6667,0,9.333,8.5,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MMR,Myanmar,un_member,2,0.577,6,10,0.625,0,2.25,1.5,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MNE,Montenegro,un_member,6.667,0.471,3,13,0.8125,0,7,6.5,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MNG,Mongolia,un_member,6.714,0.7,7,9,0.5625,0,7,6.5,0.582
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MOZ,Mozambique,un_member,4.2,0.4,5,10,0.6667,0,4,4.5,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MRT,Mauritania,un_member,2.2,0.4,5,10,0.6667,0,2.333,2,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MUS,Mauritius,un_member,7,0.816,6,10,0.625,0,6.5,7.25,0.685
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MWI,Malawi,un_member,5.6,0.49,5,11,0.6875,0,5.5,5.667,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,MYS,Malaysia,un_member,4.833,1.067,6,10,0.625,0,6,4.25,0.559
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,NAM,Namibia,un_member,6.5,0.5,4,11,0.7333,0,7,6,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,NER,Niger,un_member,3.6,0.49,5,11,0.6875,0,3.75,3,0.314
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,NGA,Nigeria,un_member,4,0.632,5,10,0.6667,0,4,4,0.707
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,NIC,Nicaragua,un_member,2.778,0.786,9,7,0.4375,0,3,2.6,0.425
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,NLD,Netherlands,un_member,9.625,0.696,8,8,0.5,0,10,9,0.298
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,NOR,Norway,un_member,9.714,0.452,7,9,0.5625,0,10,9,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,NPL,Nepal,un_member,5.333,0.471,6,10,0.625,0,5.25,5.5,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,NRU,Nauru,un_member,6,1.195,7,9,0.5625,0,6,6,1.003
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,NZL,New Zealand,un_member,9.6,0.49,5,10,0.6667,0,10,9,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,OMN,Oman,un_member,3.222,0.629,9,6,0.4,0,3.333,3,0.289
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,PAK,Pakistan,un_member,3.2,0.4,5,11,0.6875,0,3,3.5,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,PAN,Panama,un_member,6.75,0.829,4,12,0.75,0,7,6,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,PER,Peru,un_member,6.167,0.373,6,10,0.625,0,6.333,6,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,PHL,Philippines,un_member,5.667,0.471,6,10,0.625,0,5.667,5.667,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,PLW,Palau,un_member,7.2,0.748,5,10,0.6667,0,7.25,7,0.583
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,PNG,Papua New Guinea,un_member,4.857,0.639,7,9,0.5625,0,5,4.667,0.505
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,POL,Poland,un_member,7.2,0.4,5,11,0.6875,0,7.333,7,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,PRI,Puerto Rico,territory,8.167,0.898,6,9,0.6,0,8.667,7.667,0.65
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,PRK,North Korea,un_member,0,0.0,8,7,0.4667,0,0,0,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,PRT,Portugal,un_member,8.875,0.781,8,8,0.5,0,9.5,8.25,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,PRY,Paraguay,un_member,5.667,0.943,6,10,0.625,0,6.333,5,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,PSE,Palestine,un_observer,3,1.414,5,11,0.6875,0,4,1.5,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,QAT,Qatar,un_member,2.8,0.748,5,11,0.6875,0,3,2.5,0.583
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ROU,Romania,un_member,7.667,0.471,3,13,0.8125,0,8,7,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,RUS,Russia,un_member,2.143,0.639,7,9,0.5625,0,2.5,1.667,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,RWA,Rwanda,un_member,3.2,0.4,5,11,0.6875,0,3.333,3,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SAU,Saudi Arabia,un_member,2.2,0.4,5,11,0.6875,0,2,2.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SDN,Sudan,un_member,1.333,0.745,6,10,0.625,0,1.667,1,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SEN,Senegal,un_member,5.5,0.764,6,10,0.625,0,5.75,5,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SGP,Singapore,un_member,6,1.0,6,9,0.6,0,6.25,5.5,0.74
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SLB,Solomon Islands,un_member,5.75,0.661,8,8,0.5,0,5.75,5.75,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SLE,Sierra Leone,un_member,4.5,0.5,6,10,0.625,0,5,4.25,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SLV,El Salvador,un_member,4.8,0.748,5,11,0.6875,0,4.667,5,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SMR,San Marino,un_member,9.5,0.5,6,10,0.625,0,9.667,9.333,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SOM,Somalia,un_member,1,0.816,6,10,0.625,0,1.667,0.333,0.342
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SRB,Serbia,un_member,6.444,0.497,9,6,0.4,0,6.6,6.25,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SSD,South Sudan,un_member,1.2,0.98,5,11,0.6875,0,1,1.333,1.03
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,STP,Sao Tome and Principe,un_member,6.25,0.433,4,12,0.75,0,6.333,6,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SUR,Suriname,un_member,6.25,0.433,4,12,0.75,0,6,6.333,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SVK,Slovakia,un_member,8.5,0.5,8,8,0.5,0,8.667,8,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SVN,Slovenia,un_member,8.667,0.816,9,7,0.4375,0,9,8,0.491
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SWE,Sweden,un_member,9.833,0.373,6,10,0.625,0,10,9.667,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SWZ,Eswatini,un_member,3.25,0.661,8,8,0.5,0,3.333,3,0.612
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SYC,Seychelles,un_member,7.143,0.639,7,9,0.5625,0,7.2,7,0.505
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,SYR,Syria,un_member,0.4,0.49,5,11,0.6875,0,1,0,0.314
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,TCD,Chad,un_member,2.2,0.748,5,11,0.6875,0,2,2.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,TGO,Togo,un_member,4,1.0,6,10,0.625,0,4.5,3,0.685
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,THA,Thailand,un_member,4.6,0.49,5,11,0.6875,0,5,4.333,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,TJK,Tajikistan,un_member,2.714,0.452,7,9,0.5625,0,2.8,2.5,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,TKM,Turkmenistan,un_member,1,0.816,6,10,0.625,0,1.333,0.667,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,TLS,Timor-Leste,un_member,5.333,0.745,6,10,0.625,0,5.5,5,0.425
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,TON,Tonga,un_member,5.667,0.471,3,13,0.8125,0,5.667,,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,TTO,Trinidad and Tobago,un_member,7.333,0.471,6,10,0.625,0,7.5,7.25,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,TUN,Tunisia,un_member,5.625,0.484,8,8,0.5,0,5.667,5.6,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,TUR,Turkey,un_member,4,0.0,6,10,0.625,0,4,4,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,TUV,Tuvalu,un_member,7.167,0.373,6,10,0.625,0,7.25,7,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,TWN,Taiwan,disputed,8.5,0.764,6,9,0.6,0,9,8,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,TZA,Tanzania,un_member,3.333,0.471,3,13,0.8125,0,3.5,3,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,UGA,Uganda,un_member,3.6,0.49,5,10,0.6667,0,3.5,4,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,UKR,Ukraine,un_member,6.4,0.49,5,11,0.6875,0,7,6,0.083
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,URY,Uruguay,un_member,8.889,0.737,9,7,0.4375,0,9,8.667,0.382
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,USA,United States,un_member,8,0.535,7,9,0.5625,0,8.333,7.75,0.298
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,UZB,Uzbekistan,un_member,2.143,0.35,7,9,0.5625,0,2.2,2,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,VAT,Vatican City,un_observer,5,0.816,6,10,0.625,0,4.5,5.25,0.791
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,VCT,Saint Vincent and the Grenadines,un_member,7.5,0.707,8,8,0.5,0,7.5,7.5,0.617
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,VEN,Venezuela,un_member,1.8,0.4,5,11,0.6875,0,2,1.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,VNM,Vietnam,un_member,3,0.707,4,12,0.75,0,3.5,2.5,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,VUT,Vanuatu,un_member,6.167,0.898,6,10,0.625,0,6.167,,0.82
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,WSM,Samoa,un_member,7.667,0.471,3,13,0.8125,0,7,8,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,XKX,Kosovo,disputed,5.833,0.687,6,10,0.625,0,6,5.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,YEM,Yemen,un_member,0.6,0.49,5,11,0.6875,0,0.5,0.667,0.314
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ZAF,South Africa,un_member,5.667,1.247,3,13,0.8125,0,6,5.5,1.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ZMB,Zambia,un_member,5,0.0,5,11,0.6875,0,5,5,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,civil_liberties,ZWE,Zimbabwe,un_member,2.2,0.4,5,11,0.6875,0,2.5,2,0.167
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,AFG,Afghanistan,un_member,9.6,0.49,5,11,0.6875,0,10,9,0.314
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,AGO,Angola,un_member,8.125,0.331,8,7,0.4667,0,8.167,8,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ALB,Albania,un_member,6,0.0,4,12,0.75,0,6,6,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,AND,Andorra,un_member,1.333,0.471,3,13,0.8125,0,1,1.5,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ARE,United Arab Emirates,un_member,3.889,0.875,9,7,0.4375,0,4.2,3.5,0.322
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ARG,Argentina,un_member,5.5,0.5,2,13,0.8667,0,,5.5,
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ARM,Armenia,un_member,5,0.632,5,11,0.6875,0,5.5,4.667,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ATG,Antigua and Barbuda,un_member,4.286,0.452,7,9,0.5625,0,4.4,4,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,AUS,Australia,un_member,1.2,0.748,5,10,0.6667,0,1,1.25,0.707
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,AUT,Austria,un_member,1.667,0.471,3,12,0.8,0,1.5,2,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,AZE,Azerbaijan,un_member,7.5,0.5,6,9,0.6,0,7.75,7,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BDI,Burundi,un_member,7.833,0.687,6,10,0.625,0,8.333,7.333,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BEL,Belgium,un_member,1.667,0.471,3,13,0.8125,0,2,1.5,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BEN,Benin,un_member,6.167,0.373,6,10,0.625,0,6,6.5,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BFA,Burkina Faso,un_member,6.833,0.373,6,10,0.625,0,6.75,7,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BGD,Bangladesh,un_member,7.5,0.5,6,10,0.625,0,8,7.4,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BGR,Bulgaria,un_member,5.333,0.471,6,10,0.625,0,5.333,5.333,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BHR,Bahrain,un_member,4.222,0.916,9,7,0.4375,0,4.667,3.333,0.208
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BHS,Bahamas,un_member,3.833,1.344,6,10,0.625,0,5.5,3,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BIH,Bosnia and Herzegovina,un_member,6,0.707,4,12,0.75,0,6.5,5.5,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BLR,Belarus,un_member,6.571,0.495,7,9,0.5625,0,6.75,6.333,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BLZ,Belize,un_member,5.25,0.433,4,12,0.75,0,5,5.333,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BOL,Bolivia,un_member,6.4,0.49,5,10,0.6667,0,6.5,6,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BRA,Brazil,un_member,6,0.0,6,10,0.625,0,6,6,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BRB,Barbados,un_member,2.857,0.833,7,9,0.5625,0,3.333,2.5,0.544
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BRN,Brunei,un_member,3.75,1.479,4,11,0.7333,0,5,2.5,1.65
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BTN,Bhutan,un_member,2.2,0.4,5,11,0.6875,0,2,2.333,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,BWA,Botswana,un_member,3.333,0.745,6,10,0.625,0,3.75,2.5,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,CAF,Central African Republic,un_member,8.571,0.728,7,9,0.5625,0,9,8,0.272
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,CAN,Canada,un_member,1.429,0.495,7,9,0.5625,0,1.75,1,0.361
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,CHE,Switzerland,un_member,1,0.0,5,10,0.6667,0,1,1,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,CHL,Chile,un_member,3,0.632,5,10,0.6667,0,3.333,2.5,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,CHN,China,un_member,5.5,0.5,6,9,0.6,0,6,5.25,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,CIV,Côte d'Ivoire,un_member,6.6,1.02,5,11,0.6875,0,8,6.25,0.314
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,CMR,Cameroon,un_member,7.833,0.687,6,10,0.625,0,7.8,8,0.722
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,COD,Democratic Republic of the Congo,un_member,8.875,0.599,8,7,0.4667,0,9.25,8.5,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,COG,Republic of the Congo,un_member,7.5,0.5,4,12,0.75,0,8,7.333,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,COL,Colombia,un_member,6.333,0.471,3,12,0.8,0,6.5,6,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,COM,Comoros,un_member,7.2,0.4,5,11,0.6875,0,7.333,7,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,CPV,Cabo Verde,un_member,4.8,0.748,5,11,0.6875,0,5,4.5,0.816
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,CRI,Costa Rica,un_member,3.333,0.471,3,13,0.8125,0,4,3,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,CUB,Cuba,un_member,7.333,0.943,3,12,0.8,0,8,6,1.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,CYP,Cyprus,un_member,4.333,0.471,3,13,0.8125,0,4.5,4,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,CZE,Czechia,un_member,3.571,0.495,7,9,0.5625,0,3.75,3.333,0.361
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,DEU,Germany,un_member,1.714,0.7,7,8,0.5333,0,1.75,1.667,0.74
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,DJI,Djibouti,un_member,7,0.0,5,11,0.6875,0,7,7,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,DMA,Dominica,un_member,4.25,0.829,4,12,0.75,0,5,3.5,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,DNK,Denmark,un_member,0.714,0.7,7,8,0.5333,0,1.333,0.25,0.314
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,DOM,Dominican Republic,un_member,6,0.0,6,9,0.6,0,6,6,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,DZA,Algeria,un_member,6.571,0.495,7,9,0.5625,0,6.8,6,0.361
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ECU,Ecuador,un_member,6.25,0.433,4,12,0.75,0,6.333,6,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,EGY,Egypt,un_member,6.25,0.433,4,12,0.75,0,,6.25,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ERI,Eritrea,un_member,7.6,0.8,5,11,0.6875,0,9,7.25,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ESH,Western Sahara,disputed,,,0,16,1.0,0,,,
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ESP,Spain,un_member,3.5,0.764,6,10,0.625,0,3.667,3.333,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,EST,Estonia,un_member,2.2,0.4,5,11,0.6875,0,2.333,2,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ETH,Ethiopia,un_member,6.833,0.687,6,10,0.625,0,7,6.667,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,FIN,Finland,un_member,1.2,0.748,5,11,0.6875,0,1.5,0,0.65
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,FJI,Fiji,un_member,4.667,0.943,6,10,0.625,0,4.75,4.5,0.74
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,FRA,France,un_member,2.833,0.373,6,10,0.625,0,2.667,3,0.144
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,FSM,Micronesia,un_member,5,1.0,2,14,0.875,0,6,4,1.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,GAB,Gabon,un_member,6.75,0.433,8,8,0.5,0,7,6.5,0.41
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,GBR,United Kingdom,un_member,2.5,0.5,6,10,0.625,0,2.333,2.667,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,GEO,Georgia,un_member,3.4,0.49,5,11,0.6875,0,3,4,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,GHA,Ghana,un_member,5.167,0.687,6,10,0.625,0,6,4.75,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,GIN,Guinea,un_member,7.5,0.5,6,10,0.625,0,7.75,7,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,GMB,Gambia,un_member,7.5,1.5,2,13,0.8667,0,9,6,1.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,GNB,Guinea-Bissau,un_member,8,0.0,6,10,0.625,0,8,8,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,GNQ,Equatorial Guinea,un_member,8.6,0.49,5,11,0.6875,0,9,8,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,GRC,Greece,un_member,4.8,0.748,5,11,0.6875,0,5,4.5,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,GRD,Grenada,un_member,4.125,0.599,8,7,0.4667,0,4.5,3.75,0.505
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,GRL,Greenland,territory,2.333,1.247,3,13,0.8125,0,4,1.5,1.247
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,GTM,Guatemala,un_member,6.333,0.471,6,10,0.625,0,6.5,6.25,0.208
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,GUY,Guyana,un_member,5.833,0.898,6,9,0.6,0,6.25,5,0.685
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,HKG,Hong Kong,territory,2.4,0.49,5,11,0.6875,0,2.5,2,0.083
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,HND,Honduras,un_member,7.667,0.471,3,13,0.8125,0,8,7,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,HRV,Croatia,un_member,4.6,0.49,5,11,0.6875,0,4.5,4.667,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,HTI,Haiti,un_member,8.25,0.433,4,12,0.75,0,8,8.333,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,HUN,Hungary,un_member,5.4,0.49,5,11,0.6875,0,5.333,5.5,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,IDN,Indonesia,un_member,6.125,0.331,8,8,0.5,0,6.2,6,0.144
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,IND,India,un_member,6,0.816,9,7,0.4375,0,6.333,5.333,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,IRL,Ireland,un_member,1.833,0.687,6,10,0.625,0,2.333,1.333,0.722
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,IRN,Iran,un_member,7.5,0.866,4,11,0.7333,0,8,6,0.943
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,IRQ,Iraq,un_member,8.75,0.433,4,12,0.75,0,9,8.5,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ISL,Iceland,un_member,1.333,0.471,6,10,0.625,0,1.5,1,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ISR,Israel,un_member,3.333,0.745,6,9,0.6,0,3.333,3.333,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ITA,Italy,un_member,4.375,0.696,8,8,0.5,0,4.75,4,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,JAM,Jamaica,un_member,4.833,0.373,6,9,0.6,0,5,4.667,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,JOR,Jordan,un_member,5.143,0.35,7,9,0.5625,0,5.2,5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,JPN,Japan,un_member,1.8,0.4,5,11,0.6875,0,1.5,2,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,KAZ,Kazakhstan,un_member,7.25,0.433,4,11,0.7333,0,7.333,7,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,KEN,Kenya,un_member,6.857,0.833,7,8,0.5333,0,7.25,6.333,0.144
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,KGZ,Kyrgyzstan,un_member,7,0.5,8,7,0.4667,0,7.25,6.75,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,KHM,Cambodia,un_member,8,0.577,6,10,0.625,0,8.333,7.667,0.567
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,KIR,Kiribati,un_member,5.4,0.49,5,11,0.6875,0,5.667,5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,KNA,Saint Kitts and Nevis,un_member,3.5,0.957,6,9,0.6,0,3.5,3.5,0.875
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,KOR,South Korea,un_member,2.6,0.49,5,10,0.6667,0,2.5,2.667,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,KWT,Kuwait,un_member,3.4,0.49,5,11,0.6875,0,,3.4,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,LAO,Laos,un_member,7.333,0.471,6,10,0.625,0,7.667,7,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,LBN,Lebanon,un_member,7,0.816,3,13,0.8125,0,7.5,6,0.75
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,LBR,Liberia,un_member,7.6,0.8,5,11,0.6875,0,8.5,7,0.82
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,LBY,Libya,un_member,8.375,0.484,8,8,0.5,0,8.75,8,0.276
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,LCA,Saint Lucia,un_member,4.4,0.49,5,11,0.6875,0,4.667,4,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,LIE,Liechtenstein,un_member,1.25,0.433,4,12,0.75,0,1.333,1,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,LKA,Sri Lanka,un_member,5.667,0.471,6,10,0.625,0,5.5,5.75,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,LSO,Lesotho,un_member,5.857,0.35,7,9,0.5625,0,6,5.75,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,LTU,Lithuania,un_member,4,0.632,5,11,0.6875,0,4,4,0.707
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,LUX,Luxembourg,un_member,1.25,0.433,4,12,0.75,0,1.333,1,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,LVA,Latvia,un_member,3.333,0.471,3,12,0.8,0,3.5,3,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MAC,Macau,territory,2.8,0.4,5,10,0.6667,0,2.667,3,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MAR,Morocco,un_member,5.5,0.5,4,12,0.75,0,5.5,,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MCO,Monaco,un_member,2.286,0.881,7,9,0.5625,0,2.5,2,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MDA,Moldova,un_member,6.833,0.687,6,10,0.625,0,7,6.5,0.65
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MDG,Madagascar,un_member,7,0.632,5,11,0.6875,0,7.5,6.667,0.417
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MDV,Maldives,un_member,6,0.707,4,12,0.75,0,6.5,5.5,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MEX,Mexico,un_member,6.2,0.4,5,11,0.6875,0,6.5,6,0.125
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MHL,Marshall Islands,un_member,4.5,0.5,4,11,0.7333,0,5,4.333,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MKD,North Macedonia,un_member,5,0.0,2,13,0.8667,0,5,5,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MLI,Mali,un_member,7,0.0,4,12,0.75,0,,7,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MLT,Malta,un_member,3.5,0.5,8,8,0.5,0,3.6,3.333,0.333
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MMR,Myanmar,un_member,8.5,0.866,4,12,0.75,0,9,7,0.333
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MNE,Montenegro,un_member,4.6,0.49,5,11,0.6875,0,5,4.333,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MNG,Mongolia,un_member,5.5,0.5,6,10,0.625,0,5.5,5.5,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MOZ,Mozambique,un_member,7.25,0.433,4,12,0.75,0,,7.25,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MRT,Mauritania,un_member,7.429,0.495,7,9,0.5625,0,7.6,7,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MUS,Mauritius,un_member,3.5,0.5,4,12,0.75,0,4,3.333,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MWI,Malawi,un_member,6.5,0.5,4,12,0.75,0,6.5,6.5,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,MYS,Malaysia,un_member,4.857,0.35,7,9,0.5625,0,5,4.75,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,NAM,Namibia,un_member,4.889,0.314,9,7,0.4375,0,5,4.667,0.144
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,NER,Niger,un_member,7.333,0.745,6,9,0.6,0,7.333,7.333,0.314
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,NGA,Nigeria,un_member,8.167,0.373,6,10,0.625,0,8.333,8,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,NIC,Nicaragua,un_member,7.6,0.49,5,11,0.6875,0,7.75,7,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,NLD,Netherlands,un_member,1.167,0.373,6,10,0.625,0,1.5,1,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,NOR,Norway,un_member,0.667,0.471,9,7,0.4375,0,0.8,0.5,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,NPL,Nepal,un_member,6.6,0.49,5,11,0.6875,0,7,6,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,NRU,Nauru,un_member,4.4,1.2,5,11,0.6875,0,4.667,4,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,NZL,New Zealand,un_member,0.833,0.687,6,10,0.625,0,1.25,0,0.74
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,OMN,Oman,un_member,3.667,0.471,3,13,0.8125,0,4,3.5,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,PAK,Pakistan,un_member,7.714,0.452,7,9,0.5625,0,8,7.6,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,PAN,Panama,un_member,6,0.0,2,14,0.875,0,6,,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,PER,Peru,un_member,5.833,0.898,6,9,0.6,0,6.25,5,0.614
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,PHL,Philippines,un_member,6.429,0.495,7,9,0.5625,0,6.75,6,0.079
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,PLW,Palau,un_member,4,0.707,4,12,0.75,0,4.5,3.5,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,PNG,Papua New Guinea,un_member,7,0.0,2,14,0.875,0,,7,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,POL,Poland,un_member,4.286,0.452,7,9,0.5625,0,4.5,4,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,PRI,Puerto Rico,territory,4.167,0.373,6,10,0.625,0,4.25,4,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,PRK,North Korea,un_member,9.5,0.5,6,9,0.6,0,9.75,9,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,PRT,Portugal,un_member,3.25,0.433,4,11,0.7333,0,3.333,3,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,PRY,Paraguay,un_member,6.429,0.495,7,9,0.5625,0,6.667,6.25,0.079
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,PSE,Palestine,un_observer,7.25,0.433,4,12,0.75,0,7.25,,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,QAT,Qatar,un_member,3.375,0.992,8,8,0.5,0,3.8,2.667,0.82
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ROU,Romania,un_member,5,0.632,5,11,0.6875,0,5.333,4.5,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,RUS,Russia,un_member,8,0.816,3,12,0.8,0,8.5,7,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,RWA,Rwanda,un_member,2.667,0.745,6,9,0.6,0,2.5,2.75,0.65
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SAU,Saudi Arabia,un_member,5.75,0.968,8,8,0.5,0,6.2,5,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SDN,Sudan,un_member,8.25,0.829,4,12,0.75,0,9,7.5,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SEN,Senegal,un_member,5.889,0.737,9,7,0.4375,0,6.2,5.5,0.745
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SGP,Singapore,un_member,1.125,0.331,8,7,0.4667,0,1.2,1,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SLB,Solomon Islands,un_member,5.5,0.764,6,10,0.625,0,6,5.25,0.829
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SLE,Sierra Leone,un_member,7.5,0.5,6,10,0.625,0,7.667,7.333,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SLV,El Salvador,un_member,6.667,0.745,6,10,0.625,0,7,6,0.75
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SMR,San Marino,un_member,1.167,0.373,6,10,0.625,0,1,1.333,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SOM,Somalia,un_member,9.667,0.471,6,9,0.6,0,10,9,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SRB,Serbia,un_member,5.333,0.471,6,10,0.625,0,6,5,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SSD,South Sudan,un_member,9.333,0.471,6,9,0.6,0,9.333,9.333,0.314
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,STP,Sao Tome and Principe,un_member,5,0.0,3,13,0.8125,0,5,5,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SUR,Suriname,un_member,6,,1,14,0.9333,0,6,,
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SVK,Slovakia,un_member,4,0.894,5,11,0.6875,0,4.333,3.5,0.85
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SVN,Slovenia,un_member,3.286,0.452,7,9,0.5625,0,3.333,3,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SWE,Sweden,un_member,1,0.0,5,11,0.6875,0,1,1,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SWZ,Eswatini,un_member,5.75,1.09,4,12,0.75,0,6.5,5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SYC,Seychelles,un_member,3.2,0.748,5,11,0.6875,0,3.667,2.5,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,SYR,Syria,un_member,9,0.632,5,11,0.6875,0,9.333,8.5,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,TCD,Chad,un_member,8.571,0.728,7,8,0.5333,0,9,8,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,TGO,Togo,un_member,7,0.577,6,10,0.625,0,7.2,6,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,THA,Thailand,un_member,6,0.632,5,11,0.6875,0,6.25,5,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,TJK,Tajikistan,un_member,7.25,0.433,4,12,0.75,0,8,7,0.167
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,TKM,Turkmenistan,un_member,8.25,0.433,4,12,0.75,0,8.5,8,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,TLS,Timor-Leste,un_member,5.857,0.35,7,8,0.5333,0,6,5.667,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,TON,Tonga,un_member,4.6,0.8,5,11,0.6875,0,4.667,4.5,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,TTO,Trinidad and Tobago,un_member,5.25,0.433,4,11,0.7333,0,5.333,5,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,TUN,Tunisia,un_member,5.667,0.745,6,9,0.6,0,6.333,5,0.65
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,TUR,Turkey,un_member,5.429,0.728,7,9,0.5625,0,5.4,5.5,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,TUV,Tuvalu,un_member,4,0.0,3,13,0.8125,0,4,,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,TWN,Taiwan,disputed,2.25,0.433,4,12,0.75,0,2.5,2,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,TZA,Tanzania,un_member,7,0.577,6,9,0.6,0,7.25,6.5,0.375
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,UGA,Uganda,un_member,7.5,0.764,6,9,0.6,0,8,6.5,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,UKR,Ukraine,un_member,7,1.095,5,11,0.6875,0,7,7,1.133
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,URY,Uruguay,un_member,3.667,0.745,6,9,0.6,0,4.333,3,0.74
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,USA,United States,un_member,2.667,0.471,6,10,0.625,0,2.5,3,0.208
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,UZB,Uzbekistan,un_member,7.857,0.639,7,9,0.5625,0,8.25,7.333,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,VAT,Vatican City,un_observer,2.667,0.471,3,12,0.8,0,2.5,3,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,VCT,Saint Vincent and the Grenadines,un_member,4.125,1.269,8,8,0.5,0,4.667,2.5,1.01
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,VEN,Venezuela,un_member,9,0.707,4,12,0.75,0,9.333,8,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,VNM,Vietnam,un_member,6.25,0.829,8,8,0.5,0,6.8,5.333,0.54
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,VUT,Vanuatu,un_member,4.6,0.49,5,11,0.6875,0,5,4.333,0.083
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,WSM,Samoa,un_member,3.5,0.764,6,10,0.625,0,3.667,3.333,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,XKX,Kosovo,disputed,6.25,1.09,4,11,0.7333,0,7,5.5,0.816
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,YEM,Yemen,un_member,9.2,0.4,5,11,0.6875,0,9,9.333,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ZAF,South Africa,un_member,6.5,0.5,6,10,0.625,0,6.6,6,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ZMB,Zambia,un_member,6.5,0.5,6,10,0.625,0,6.667,6.333,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,corruption,ZWE,Zimbabwe,un_member,8,0.816,6,9,0.6,0,8.25,7.5,0.54
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,AFG,Afghanistan,un_member,1.333,0.471,6,10,0.625,0,1.5,1,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,AGO,Angola,un_member,2.8,0.4,5,11,0.6875,0,3,2.5,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ALB,Albania,un_member,5.8,0.4,5,11,0.6875,0,5.667,6,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,AND,Andorra,un_member,8,0.535,7,9,0.5625,0,8,,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ARE,United Arab Emirates,un_member,1.5,0.957,6,10,0.625,0,2,1,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ARG,Argentina,un_member,7,0.535,7,9,0.5625,0,7.2,6.5,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ARM,Armenia,un_member,5.857,0.833,7,9,0.5625,0,6.333,5.5,0.831
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ATG,Antigua and Barbuda,un_member,6.667,1.106,6,10,0.625,0,6.8,6,1.031
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,AUS,Australia,un_member,10,0.0,4,12,0.75,0,10,10,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,AUT,Austria,un_member,9.571,0.495,7,9,0.5625,0,9.6,9.5,0.298
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,AZE,Azerbaijan,un_member,2.167,0.373,6,10,0.625,0,2.2,2,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BDI,Burundi,un_member,1.667,0.471,3,13,0.8125,0,2,1,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BEL,Belgium,un_member,9.429,0.495,7,9,0.5625,0,9.4,9.5,0.079
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BEN,Benin,un_member,5.2,0.748,5,11,0.6875,0,5.2,,0.829
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BFA,Burkina Faso,un_member,3.667,0.745,6,10,0.625,0,4,3.333,0.314
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BGD,Bangladesh,un_member,4.143,0.639,7,9,0.5625,0,4.4,3.5,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BGR,Bulgaria,un_member,7,0.535,7,9,0.5625,0,7.2,6.5,0.567
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BHR,Bahrain,un_member,1.875,0.331,8,8,0.5,0,2,1.75,0.118
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BHS,Bahamas,un_member,7.6,1.02,5,11,0.6875,0,7.25,9,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BIH,Bosnia and Herzegovina,un_member,5.5,0.5,4,12,0.75,0,5.5,,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BLR,Belarus,un_member,1,0.632,5,11,0.6875,0,1.25,0,0.417
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BLZ,Belize,un_member,7,0.471,9,7,0.4375,0,6.8,7.25,0.312
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BOL,Bolivia,un_member,5,0.816,6,10,0.625,0,5,5,0.685
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BRA,Brazil,un_member,6.833,0.373,6,10,0.625,0,6.8,7,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BRB,Barbados,un_member,7.833,0.373,6,10,0.625,0,7.75,8,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BRN,Brunei,un_member,1.6,0.49,5,11,0.6875,0,1.75,1,0.083
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BTN,Bhutan,un_member,5,0.0,5,11,0.6875,0,5,5,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,BWA,Botswana,un_member,7.125,0.599,8,8,0.5,0,7.2,7,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,CAF,Central African Republic,un_member,2.75,0.433,4,12,0.75,0,2.75,,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,CAN,Canada,un_member,9.8,0.4,5,11,0.6875,0,9.75,10,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,CHE,Switzerland,un_member,9.833,0.373,6,10,0.625,0,10,9.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,CHL,Chile,un_member,8,0.0,8,8,0.5,0,8,8,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,CHN,China,un_member,1,0.632,5,11,0.6875,0,1,1,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,CIV,Côte d'Ivoire,un_member,4,1.0,6,10,0.625,0,4.5,3,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,CMR,Cameroon,un_member,2.667,0.471,6,10,0.625,0,2.6,3,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,COD,Democratic Republic of the Congo,un_member,2.333,0.745,6,10,0.625,0,2.4,2,0.866
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,COG,Republic of the Congo,un_member,2.5,0.5,6,10,0.625,0,2.6,2,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,COL,Colombia,un_member,5,0.707,4,12,0.75,0,5.333,4,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,COM,Comoros,un_member,4,0.535,7,9,0.5625,0,4,,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,CPV,Cabo Verde,un_member,7.111,0.567,9,7,0.4375,0,7,7.25,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,CRI,Costa Rica,un_member,8.833,0.898,6,10,0.625,0,8.75,9,0.82
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,CUB,Cuba,un_member,1.5,0.5,8,8,0.5,0,1.667,1,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,CYP,Cyprus,un_member,8.2,0.748,5,11,0.6875,0,8.25,8,0.707
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,CZE,Czechia,un_member,9,0.471,9,7,0.4375,0,9,9,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,DEU,Germany,un_member,9.5,0.5,4,12,0.75,0,9.667,9,0.333
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,DJI,Djibouti,un_member,2.4,0.49,5,11,0.6875,0,2.5,2,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,DMA,Dominica,un_member,7.875,1.053,8,8,0.5,0,7.333,9.5,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,DNK,Denmark,un_member,9.875,0.331,8,8,0.5,0,10,9.5,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,DOM,Dominican Republic,un_member,6.25,0.661,8,8,0.5,0,6.333,6,0.595
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,DZA,Algeria,un_member,3.333,0.471,6,10,0.625,0,3.5,3,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ECU,Ecuador,un_member,6,0.5,8,8,0.5,0,6,6,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,EGY,Egypt,un_member,2.75,0.433,8,8,0.5,0,3,2,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ERI,Eritrea,un_member,0.5,0.5,6,10,0.625,0,1,0,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ESH,Western Sahara,disputed,1,,1,15,0.9375,0,,1,
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ESP,Spain,un_member,8.833,0.687,6,10,0.625,0,9,8,0.595
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,EST,Estonia,un_member,9.167,0.373,6,10,0.625,0,9,9.5,0.118
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ETH,Ethiopia,un_member,3.1,0.831,10,6,0.375,0,3.5,2.5,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,FIN,Finland,un_member,9.5,0.5,2,14,0.875,0,10,9,
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,FJI,Fiji,un_member,5.375,0.484,8,8,0.5,0,5.2,5.667,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,FRA,France,un_member,9.5,0.5,4,12,0.75,0,9.5,,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,FSM,Micronesia,un_member,6.6,0.8,5,11,0.6875,0,6,7.5,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,GAB,Gabon,un_member,2.857,0.35,7,9,0.5625,0,2.833,3,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,GBR,United Kingdom,un_member,9.667,0.471,3,13,0.8125,0,9.5,10,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,GEO,Georgia,un_member,5.875,0.599,8,8,0.5,0,6,5.5,0.612
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,GHA,Ghana,un_member,6.5,0.764,6,10,0.625,0,6.667,6.333,0.875
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,GIN,Guinea,un_member,2.8,0.4,5,11,0.6875,0,3,2.5,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,GMB,Gambia,un_member,4.5,0.5,4,12,0.75,0,4,4.667,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,GNB,Guinea-Bissau,un_member,2.8,0.4,5,11,0.6875,0,3,2.5,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,GNQ,Equatorial Guinea,un_member,1.167,0.373,6,10,0.625,0,1.2,1,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,GRC,Greece,un_member,8.8,0.4,5,11,0.6875,0,9,8.667,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,GRD,Grenada,un_member,7.571,1.05,7,9,0.5625,0,7.25,8,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,GRL,Greenland,territory,8.5,0.5,4,12,0.75,0,8.5,,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,GTM,Guatemala,un_member,5,0.535,7,9,0.5625,0,5.2,4.5,0.342
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,GUY,Guyana,un_member,6.333,0.471,9,7,0.4375,0,6.167,6.667,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,HKG,Hong Kong,territory,2.167,1.344,6,10,0.625,0,3,0.5,0.829
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,HND,Honduras,un_member,3.889,0.875,9,7,0.4375,0,4.2,3.5,0.298
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,HRV,Croatia,un_member,8,0.866,8,8,0.5,0,7.6,8.667,0.595
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,HTI,Haiti,un_member,3.286,0.881,7,9,0.5625,0,3.2,3.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,HUN,Hungary,un_member,6,0.0,2,14,0.875,0,6,6,
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,IDN,Indonesia,un_member,6,0.816,9,7,0.4375,0,6.6,5.25,0.647
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,IND,India,un_member,6.8,0.4,5,11,0.6875,0,6.8,,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,IRL,Ireland,un_member,9.6,0.49,5,11,0.6875,0,9.75,9,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,IRN,Iran,un_member,2,0.0,4,12,0.75,0,2,,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,IRQ,Iraq,un_member,2.286,1.03,7,9,0.5625,0,3,1.333,0.786
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ISL,Iceland,un_member,9.667,0.471,6,10,0.625,0,10,9.333,0.208
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ISR,Israel,un_member,7.778,0.629,9,7,0.4375,0,8,7,0.456
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ITA,Italy,un_member,8.5,0.866,8,8,0.5,0,9,8,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,JAM,Jamaica,un_member,7.571,0.495,7,9,0.5625,0,7.6,7.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,JOR,Jordan,un_member,3.5,1.118,4,12,0.75,0,3,4,0.943
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,JPN,Japan,un_member,8.714,0.7,7,9,0.5625,0,9,8.6,0.55
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,KAZ,Kazakhstan,un_member,2.25,0.433,4,12,0.75,0,2.333,2,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,KEN,Kenya,un_member,5,0.535,7,9,0.5625,0,5.167,4,0.342
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,KGZ,Kyrgyzstan,un_member,4.125,0.927,8,8,0.5,0,4.6,3.333,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,KHM,Cambodia,un_member,2.333,0.745,6,10,0.625,0,2.75,1.5,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,KIR,Kiribati,un_member,6.714,1.385,7,9,0.5625,0,5.75,8,1.431
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,KNA,Saint Kitts and Nevis,un_member,7,0.632,5,11,0.6875,0,7,7,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,KOR,South Korea,un_member,9,0.632,10,6,0.375,0,9,9,0.298
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,KWT,Kuwait,un_member,3.636,0.771,11,5,0.3125,0,4,2.667,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,LAO,Laos,un_member,1.286,0.7,7,9,0.5625,0,1.75,0.667,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,LBN,Lebanon,un_member,3.5,0.764,6,10,0.625,0,4,3,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,LBR,Liberia,un_member,5,0.535,7,9,0.5625,0,5,5,0.707
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,LBY,Libya,un_member,1.625,0.484,8,8,0.5,0,1.667,1.6,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,LCA,Saint Lucia,un_member,7.167,0.687,6,10,0.625,0,7,7.5,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,LIE,Liechtenstein,un_member,8.667,0.471,6,10,0.625,0,8.75,8.5,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,LKA,Sri Lanka,un_member,5.2,0.748,5,11,0.6875,0,5.2,,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,LSO,Lesotho,un_member,4.625,0.484,8,8,0.5,0,4.8,4.333,0.079
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,LTU,Lithuania,un_member,9,0.535,7,9,0.5625,0,9,9,0.298
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,LUX,Luxembourg,un_member,9.571,0.495,7,9,0.5625,0,9.75,9.333,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,LVA,Latvia,un_member,8.857,0.639,7,9,0.5625,0,8.667,9,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MAC,Macau,territory,3.25,1.09,4,12,0.75,0,3.333,3,1.08
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MAR,Morocco,un_member,3.8,0.4,5,11,0.6875,0,3.75,4,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MCO,Monaco,un_member,5.667,1.491,6,10,0.625,0,5.2,8,1.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MDA,Moldova,un_member,5.667,0.471,3,13,0.8125,0,6,5,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MDG,Madagascar,un_member,4.143,0.639,7,9,0.5625,0,4.25,4,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MDV,Maldives,un_member,4.429,0.495,7,9,0.5625,0,4.75,4,0.361
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MEX,Mexico,un_member,6.286,0.7,7,9,0.5625,0,6.6,5.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MHL,Marshall Islands,un_member,6.75,2.046,4,12,0.75,0,5,8.5,1.65
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MKD,North Macedonia,un_member,6.167,0.373,6,10,0.625,0,6.2,6,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MLI,Mali,un_member,3.571,0.728,7,9,0.5625,0,3.667,3,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MLT,Malta,un_member,9.429,0.495,7,9,0.5625,0,9.6,9,0.079
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MMR,Myanmar,un_member,1,0.894,5,11,0.6875,0,1.667,0,0.567
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MNE,Montenegro,un_member,7.25,1.639,4,12,0.75,0,6.5,8,1.639
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MNG,Mongolia,un_member,6.833,0.373,6,10,0.625,0,6.75,7,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MOZ,Mozambique,un_member,3.25,0.433,4,12,0.75,0,3,3.333,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MRT,Mauritania,un_member,2.6,0.49,5,11,0.6875,0,2.6,,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MUS,Mauritius,un_member,7.4,0.8,5,11,0.6875,0,7.4,,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MWI,Malawi,un_member,5.333,0.471,6,10,0.625,0,5.5,5,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,MYS,Malaysia,un_member,5.571,0.904,7,9,0.5625,0,5.6,5.5,0.272
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,NAM,Namibia,un_member,6.778,0.916,9,7,0.4375,0,6.5,7.333,0.505
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,NER,Niger,un_member,3.167,1.067,6,10,0.625,0,3.75,2,0.55
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,NGA,Nigeria,un_member,3.857,0.833,7,9,0.5625,0,4.2,3,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,NIC,Nicaragua,un_member,2.75,0.433,4,12,0.75,0,3,2,0.167
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,NLD,Netherlands,un_member,9.429,0.495,7,9,0.5625,0,9.5,9.333,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,NOR,Norway,un_member,9.778,0.416,9,7,0.4375,0,10,9.333,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,NPL,Nepal,un_member,5.25,0.433,4,12,0.75,0,5.333,5,0.167
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,NRU,Nauru,un_member,7,0.632,5,11,0.6875,0,7,7,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,NZL,New Zealand,un_member,10,0.0,6,10,0.625,0,10,10,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,OMN,Oman,un_member,1.4,1.02,5,11,0.6875,0,1,1.667,1.027
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,PAK,Pakistan,un_member,3.429,0.495,7,9,0.5625,0,3.5,3.333,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,PAN,Panama,un_member,6.5,0.5,6,10,0.625,0,6.75,6,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,PER,Peru,un_member,5.667,0.471,3,13,0.8125,0,5.667,,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,PHL,Philippines,un_member,5.333,0.816,9,7,0.4375,0,5.8,4.75,0.272
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,PLW,Palau,un_member,7.333,0.745,6,10,0.625,0,7,7.667,0.125
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,PNG,Papua New Guinea,un_member,4.4,0.8,5,11,0.6875,0,4.75,3,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,POL,Poland,un_member,7.5,1.258,6,10,0.625,0,7,8.5,0.85
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,PRI,Puerto Rico,territory,6.8,1.166,5,11,0.6875,0,7,6.5,1.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,PRK,North Korea,un_member,0,0.0,7,9,0.5625,0,0,0,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,PRT,Portugal,un_member,9.333,0.471,6,10,0.625,0,9.2,10,0.314
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,PRY,Paraguay,un_member,5.25,0.433,8,8,0.5,0,5.5,5,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,PSE,Palestine,un_observer,2.75,0.433,4,12,0.75,0,3,2.5,0.167
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,QAT,Qatar,un_member,1.2,0.748,5,11,0.6875,0,1.333,1,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ROU,Romania,un_member,7.571,1.178,7,9,0.5625,0,7.5,7.667,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,RUS,Russia,un_member,2.5,0.5,6,10,0.625,0,2.6,2,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,RWA,Rwanda,un_member,2.429,0.495,7,9,0.5625,0,2.5,2.333,0.312
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SAU,Saudi Arabia,un_member,0.8,0.4,5,11,0.6875,0,1,0.5,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SDN,Sudan,un_member,1.375,0.696,8,8,0.5,0,1.667,0.5,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SEN,Senegal,un_member,6,0.5,8,8,0.5,0,6,6,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SGP,Singapore,un_member,4.833,1.067,6,10,0.625,0,5.25,4,1.08
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SLB,Solomon Islands,un_member,7,0.632,5,11,0.6875,0,6.5,7.333,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SLE,Sierra Leone,un_member,4,0.577,6,10,0.625,0,4.2,3,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SLV,El Salvador,un_member,5,1.225,4,12,0.75,0,5.667,3,0.667
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SMR,San Marino,un_member,9.375,0.484,8,8,0.5,0,9.5,9.25,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SOM,Somalia,un_member,1,0.0,6,10,0.625,0,1,1,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SRB,Serbia,un_member,5.889,0.567,9,7,0.4375,0,6,5.8,0.595
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SSD,South Sudan,un_member,0.714,0.452,7,9,0.5625,0,1,0,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,STP,Sao Tome and Principe,un_member,6.5,0.957,6,10,0.625,0,6.5,6.5,0.707
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SUR,Suriname,un_member,7,0.816,9,7,0.4375,0,7,7,0.312
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SVK,Slovakia,un_member,8.625,0.696,8,8,0.5,0,8.833,8,0.204
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SVN,Slovenia,un_member,8.714,0.7,7,9,0.5625,0,9,8.333,0.567
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SWE,Sweden,un_member,9.667,0.471,6,10,0.625,0,10,9.333,0.208
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SWZ,Eswatini,un_member,1.667,0.745,6,10,0.625,0,1.8,1,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SYC,Seychelles,un_member,5.833,1.067,6,10,0.625,0,5.75,6,0.85
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,SYR,Syria,un_member,0.636,0.481,11,5,0.3125,0,1,0,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,TCD,Chad,un_member,1.5,0.5,6,10,0.625,0,1.667,1.333,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,TGO,Togo,un_member,3.4,0.663,10,6,0.375,0,3.333,3.5,0.791
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,THA,Thailand,un_member,4.167,0.373,6,10,0.625,0,4.25,4,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,TJK,Tajikistan,un_member,1.833,0.373,6,10,0.625,0,2,1.5,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,TKM,Turkmenistan,un_member,0.833,0.373,6,10,0.625,0,0.8,1,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,TLS,Timor-Leste,un_member,6,0.577,6,10,0.625,0,6,,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,TON,Tonga,un_member,4.333,0.471,3,13,0.8125,0,4,5,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,TTO,Trinidad and Tobago,un_member,7.667,0.471,6,10,0.625,0,7.667,7.667,0.208
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,TUN,Tunisia,un_member,5.556,0.497,9,7,0.4375,0,5.667,5.333,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,TUR,Turkey,un_member,4.333,0.471,6,10,0.625,0,4.667,4,0.208
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,TUV,Tuvalu,un_member,7.444,1.257,9,7,0.4375,0,6.75,8,0.687
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,TWN,Taiwan,disputed,8.6,0.8,5,11,0.6875,0,8.75,8,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,TZA,Tanzania,un_member,4.333,0.471,3,13,0.8125,0,4.5,4,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,UGA,Uganda,un_member,2.75,0.829,8,8,0.5,0,3.5,2,0.671
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,UKR,Ukraine,un_member,5.833,0.687,6,10,0.625,0,6.25,5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,URY,Uruguay,un_member,9.167,0.373,6,10,0.625,0,9.2,9,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,USA,United States,un_member,8,0.535,7,9,0.5625,0,8.25,7.667,0.54
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,UZB,Uzbekistan,un_member,1.667,0.471,3,13,0.8125,0,2,1,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,VAT,Vatican City,un_observer,2.667,0.471,3,13,0.8125,0,2.667,,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,VCT,Saint Vincent and the Grenadines,un_member,7,0.816,3,13,0.8125,0,7,,0.816
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,VEN,Venezuela,un_member,1.875,0.599,8,8,0.5,0,2.167,1,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,VNM,Vietnam,un_member,1.667,0.943,6,10,0.625,0,2,0,0.707
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,VUT,Vanuatu,un_member,6.167,0.687,6,10,0.625,0,6.167,,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,WSM,Samoa,un_member,6.714,0.452,7,9,0.5625,0,6.6,7,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,XKX,Kosovo,disputed,5.333,0.745,6,10,0.625,0,5.75,4.5,0.416
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,YEM,Yemen,un_member,1.2,0.4,5,11,0.6875,0,1.2,,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ZAF,South Africa,un_member,6.714,0.452,7,9,0.5625,0,6.8,6.5,0.208
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ZMB,Zambia,un_member,5.571,0.495,7,9,0.5625,0,5.571,,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,democracy,ZWE,Zimbabwe,un_member,2.333,0.471,3,13,0.8125,0,2.333,,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,AFG,Afghanistan,un_member,1.4,0.8,10,6,0.375,0,2,0.8,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,AGO,Angola,un_member,3.143,0.639,7,9,0.5625,0,3.333,3,0.707
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ALB,Albania,un_member,5.75,0.433,8,8,0.5,0,6,5.6,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,AND,Andorra,un_member,8.667,0.745,6,10,0.625,0,8.8,8,0.74
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ARE,United Arab Emirates,un_member,3.111,0.567,9,7,0.4375,0,3.4,2.75,0.382
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ARG,Argentina,un_member,6.429,0.495,7,9,0.5625,0,6.667,6.25,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ARM,Armenia,un_member,5.5,0.5,6,10,0.625,0,6,5.25,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ATG,Antigua and Barbuda,un_member,7.429,0.495,7,9,0.5625,0,7.667,7.25,0.272
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,AUS,Australia,un_member,8.875,0.781,8,8,0.5,0,9,8.75,0.65
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,AUT,Austria,un_member,8.857,0.639,7,9,0.5625,0,9,8.667,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,AZE,Azerbaijan,un_member,1.727,0.617,11,5,0.3125,0,1.8,1.667,0.456
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BDI,Burundi,un_member,2.167,0.687,6,10,0.625,0,2.667,1.667,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BEL,Belgium,un_member,9,0.739,11,5,0.3125,0,9.167,8.8,0.272
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BEN,Benin,un_member,6.25,1.199,8,8,0.5,0,6.5,6,0.505
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BFA,Burkina Faso,un_member,4.556,0.831,9,7,0.4375,0,4.6,4.5,0.612
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BGD,Bangladesh,un_member,3.636,0.481,11,5,0.3125,0,3.667,3.6,0.308
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BGR,Bulgaria,un_member,6,0.535,7,9,0.5625,0,6,6,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BHR,Bahrain,un_member,1.714,0.7,7,9,0.5625,0,2.333,1.25,0.74
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BHS,Bahamas,un_member,8.2,0.748,5,11,0.6875,0,8,8.5,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BIH,Bosnia and Herzegovina,un_member,5.429,0.495,7,9,0.5625,0,5.333,5.5,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BLR,Belarus,un_member,1,0.5,8,8,0.5,0,1.2,0.667,0.48
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BLZ,Belize,un_member,6.6,0.49,10,6,0.375,0,6.5,6.75,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BOL,Bolivia,un_member,5.167,0.687,6,10,0.625,0,5.667,4.667,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BRA,Brazil,un_member,5.333,0.745,6,10,0.625,0,5.5,5.25,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BRB,Barbados,un_member,7.625,1.111,8,8,0.5,0,7.2,8.333,0.758
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BRN,Brunei,un_member,2.625,0.696,8,8,0.5,0,2.8,2.333,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BTN,Bhutan,un_member,6.3,0.64,10,6,0.375,0,6.2,6.4,0.204
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,BWA,Botswana,un_member,6.571,0.495,7,9,0.5625,0,6.667,6.5,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,CAF,Central African Republic,un_member,2.571,0.904,7,9,0.5625,0,3,1.5,0.656
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,CAN,Canada,un_member,9.222,0.416,9,7,0.4375,0,9.2,9.25,0.289
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,CHE,Switzerland,un_member,9.3,0.458,10,6,0.375,0,9.4,9.2,0.18
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,CHL,Chile,un_member,7.111,0.567,9,7,0.4375,0,7.25,7,0.32
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,CHN,China,un_member,1.143,0.833,7,9,0.5625,0,1.75,0.333,0.74
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,CIV,Côte d'Ivoire,un_member,4.286,0.452,7,9,0.5625,0,4.5,4.2,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,CMR,Cameroon,un_member,2.2,0.748,10,6,0.375,0,2.8,1.6,0.493
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,COD,Democratic Republic of the Congo,un_member,2.167,0.373,6,10,0.625,0,2.333,2,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,COG,Republic of the Congo,un_member,2.833,0.373,6,10,0.625,0,3,2.75,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,COL,Colombia,un_member,4.875,1.166,8,8,0.5,0,5.4,4,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,COM,Comoros,un_member,4.571,0.495,7,9,0.5625,0,4.667,4,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,CPV,Cabo Verde,un_member,7,0.707,8,8,0.5,0,7,7,0.582
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,CRI,Costa Rica,un_member,9.167,0.373,6,10,0.625,0,9.25,9,0.157
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,CUB,Cuba,un_member,1.375,0.857,8,8,0.5,0,1.8,0.667,0.595
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,CYP,Cyprus,un_member,7.9,0.943,10,6,0.375,0,8.6,7.2,0.382
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,CZE,Czechia,un_member,8.625,0.696,8,8,0.5,0,9,8,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,DEU,Germany,un_member,8.857,0.833,7,9,0.5625,0,9.25,8.333,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,DJI,Djibouti,un_member,2,0.816,9,7,0.4375,0,2.6,1.25,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,DMA,Dominica,un_member,7.375,0.857,8,8,0.5,0,7.25,7.5,0.65
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,DNK,Denmark,un_member,9.2,0.4,5,11,0.6875,0,9.5,9,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,DOM,Dominican Republic,un_member,5.818,0.575,11,5,0.3125,0,6.2,5.5,0.167
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,DZA,Algeria,un_member,3.25,0.661,8,8,0.5,0,4,2.8,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ECU,Ecuador,un_member,4.714,1.03,7,9,0.5625,0,5,4.333,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,EGY,Egypt,un_member,2.571,0.495,7,9,0.5625,0,2.75,2.333,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ERI,Eritrea,un_member,0.222,0.416,9,7,0.4375,0,0.4,0,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ESH,Western Sahara,disputed,2.667,0.816,9,7,0.4375,0,2.667,2.667,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ESP,Spain,un_member,8.25,0.661,8,8,0.5,0,8.5,8,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,EST,Estonia,un_member,9.286,0.452,7,9,0.5625,0,9.25,9.333,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ETH,Ethiopia,un_member,3,0.943,9,7,0.4375,0,3.8,2,0.298
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,FIN,Finland,un_member,9.714,0.452,7,9,0.5625,0,10,9.333,0.204
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,FJI,Fiji,un_member,4.5,0.5,6,10,0.625,0,4.5,4.5,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,FRA,France,un_member,8.286,0.452,7,9,0.5625,0,8.5,8,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,FSM,Micronesia,un_member,7.5,0.5,6,10,0.625,0,7,8,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,GAB,Gabon,un_member,3.375,0.484,8,8,0.5,0,3.6,3,0.361
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,GBR,United Kingdom,un_member,8.375,0.484,8,8,0.5,0,8.5,8.25,0.276
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,GEO,Georgia,un_member,5.875,0.781,8,8,0.5,0,6.2,5.333,0.382
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,GHA,Ghana,un_member,6.714,1.03,7,9,0.5625,0,7.25,6,0.65
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,GIN,Guinea,un_member,3.571,0.728,7,9,0.5625,0,3.333,3.75,0.65
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,GMB,Gambia,un_member,5.286,0.7,7,9,0.5625,0,5.5,5,0.817
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,GNB,Guinea-Bissau,un_member,3.75,0.433,4,12,0.75,0,4,3.5,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,GNQ,Equatorial Guinea,un_member,1.143,0.639,7,9,0.5625,0,1.4,0.5,0.54
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,GRC,Greece,un_member,6.889,0.567,9,7,0.4375,0,6.6,7.25,0.32
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,GRD,Grenada,un_member,7.667,0.667,9,7,0.4375,0,7.667,7.667,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,GRL,Greenland,territory,8.667,0.667,9,7,0.4375,0,8.8,8.5,0.559
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,GTM,Guatemala,un_member,4.25,0.661,8,8,0.5,0,4.25,4.25,0.437
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,GUY,Guyana,un_member,6.714,0.452,7,9,0.5625,0,6,7,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,HKG,Hong Kong,territory,3.667,0.943,6,10,0.625,0,4,3,1.08
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,HND,Honduras,un_member,3.6,0.8,10,6,0.375,0,4.25,3.167,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,HRV,Croatia,un_member,6.875,0.781,8,8,0.5,0,6.5,7.25,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,HTI,Haiti,un_member,3.4,0.49,5,11,0.6875,0,3.5,3.333,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,HUN,Hungary,un_member,4.333,0.667,9,7,0.4375,0,4.75,4,0.204
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,IDN,Indonesia,un_member,5.286,0.452,7,9,0.5625,0,5.25,5.333,0.289
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,IND,India,un_member,5.25,0.661,8,8,0.5,0,6,4.8,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,IRL,Ireland,un_member,8.909,0.668,11,5,0.3125,0,9.2,8.667,0.308
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,IRN,Iran,un_member,1.182,0.575,11,5,0.3125,0,1.6,0.833,0.207
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,IRQ,Iraq,un_member,2.6,0.49,10,6,0.375,0,3,2.333,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ISL,Iceland,un_member,9.667,0.471,6,10,0.625,0,10,9.333,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ISR,Israel,un_member,6.667,0.745,6,10,0.625,0,6.333,7,0.624
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ITA,Italy,un_member,7.727,1.052,11,5,0.3125,0,8.6,7,0.9
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,JAM,Jamaica,un_member,8.625,0.696,8,8,0.5,0,9,8.25,0.55
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,JOR,Jordan,un_member,3.667,0.745,6,10,0.625,0,3.75,3.5,0.208
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,JPN,Japan,un_member,7.429,0.728,7,9,0.5625,0,7.333,7.5,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,KAZ,Kazakhstan,un_member,2.7,0.9,10,6,0.375,0,3.167,2,0.559
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,KEN,Kenya,un_member,4.286,0.452,7,9,0.5625,0,4.5,4.2,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,KGZ,Kyrgyzstan,un_member,4.167,0.898,6,10,0.625,0,5,3.333,0.722
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,KHM,Cambodia,un_member,2.75,0.433,8,8,0.5,0,2.8,2.667,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,KIR,Kiribati,un_member,7.286,0.881,7,9,0.5625,0,6.5,7.6,0.829
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,KNA,Saint Kitts and Nevis,un_member,7.4,0.49,5,11,0.6875,0,7,8,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,KOR,South Korea,un_member,7.429,0.728,7,9,0.5625,0,8,7,0.82
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,KWT,Kuwait,un_member,4.364,0.771,11,5,0.3125,0,4.667,4,0.477
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,LAO,Laos,un_member,1.286,0.452,7,9,0.5625,0,1.5,1,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,LBN,Lebanon,un_member,4,0.775,10,6,0.375,0,4.6,3.4,0.553
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,LBR,Liberia,un_member,5.273,0.617,11,5,0.3125,0,5.5,5,0.182
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,LBY,Libya,un_member,1.5,0.671,10,6,0.375,0,2,1.167,0.373
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,LCA,Saint Lucia,un_member,7.4,0.663,10,6,0.375,0,7.2,7.6,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,LIE,Liechtenstein,un_member,9.2,0.4,10,6,0.375,0,9.4,9,0.207
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,LKA,Sri Lanka,un_member,4.3,0.64,10,6,0.375,0,4.4,4.2,0.182
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,LSO,Lesotho,un_member,5.429,0.728,7,9,0.5625,0,5.5,5.333,0.829
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,LTU,Lithuania,un_member,8.375,0.696,8,8,0.5,0,8.8,7.667,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,LUX,Luxembourg,un_member,9.2,0.4,10,6,0.375,0,9.2,9.2,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,LVA,Latvia,un_member,8.286,0.452,7,9,0.5625,0,8.333,8.25,0.289
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MAC,Macau,territory,3.8,0.6,10,6,0.375,0,4,3.667,0.469
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MAR,Morocco,un_member,3.875,0.599,8,8,0.5,0,3.667,4,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MCO,Monaco,un_member,8,1.247,9,7,0.4375,0,8,8,0.893
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MDA,Moldova,un_member,5.429,0.495,7,9,0.5625,0,5.5,5.333,0.272
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MDG,Madagascar,un_member,4.111,0.567,9,7,0.4375,0,4,4.25,0.314
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MDV,Maldives,un_member,4.7,0.458,10,6,0.375,0,5,4.4,0.182
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MEX,Mexico,un_member,4.222,0.416,9,7,0.4375,0,4.5,4,0.167
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MHL,Marshall Islands,un_member,7,0.866,8,8,0.5,0,6.333,7.4,0.791
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MKD,North Macedonia,un_member,6.222,0.629,9,7,0.4375,0,6.75,5.8,0.605
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MLI,Mali,un_member,4,0.667,9,7,0.4375,0,4,4,0.447
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MLT,Malta,un_member,8,0.775,10,6,0.375,0,8.333,7.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MMR,Myanmar,un_member,1.222,0.629,9,7,0.4375,0,1.75,0.8,0.25
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MNE,Montenegro,un_member,5.571,0.728,7,9,0.5625,0,5.4,6,0.65
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MNG,Mongolia,un_member,6.273,0.617,11,5,0.3125,0,6.2,6.333,0.471
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MOZ,Mozambique,un_member,3.667,0.471,9,7,0.4375,0,4,3.4,0.446
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MRT,Mauritania,un_member,3.375,1.111,8,8,0.5,0,4.25,2.5,1.139
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MUS,Mauritius,un_member,6.5,0.5,8,8,0.5,0,6.5,6.5,0.312
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MWI,Malawi,un_member,5.857,0.639,7,9,0.5625,0,6,5.75,0.612
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,MYS,Malaysia,un_member,4.429,0.904,7,9,0.5625,0,5,3.667,0.74
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,NAM,Namibia,un_member,7.3,0.458,10,6,0.375,0,7.333,7.25,0.204
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,NER,Niger,un_member,4,0.816,12,4,0.25,0,4.333,3.667,0.207
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,NGA,Nigeria,un_member,3.625,0.857,8,8,0.5,0,4.333,3.2,0.65
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,NIC,Nicaragua,un_member,2.111,0.567,9,7,0.4375,0,2.5,1.8,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,NLD,Netherlands,un_member,9.75,0.433,8,8,0.5,0,10,9.333,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,NOR,Norway,un_member,9.714,0.452,7,9,0.5625,0,10,9.5,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,NPL,Nepal,un_member,5.429,0.728,7,9,0.5625,0,6,5,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,NRU,Nauru,un_member,6.25,0.661,8,8,0.5,0,6,6.667,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,NZL,New Zealand,un_member,9.833,0.373,6,10,0.625,0,10,9,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,OMN,Oman,un_member,2.429,0.495,7,9,0.5625,0,2.667,2.25,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,PAK,Pakistan,un_member,2.444,0.685,9,7,0.4375,0,3,1.75,0.37
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,PAN,Panama,un_member,6,0.816,9,7,0.4375,0,6.5,5.6,0.582
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,PER,Peru,un_member,5.5,0.707,8,8,0.5,0,6,5,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,PHL,Philippines,un_member,4.875,0.599,8,8,0.5,0,5.333,4.6,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,PLW,Palau,un_member,7.556,1.066,9,7,0.4375,0,7.333,7.667,0.83
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,PNG,Papua New Guinea,un_member,4.857,0.639,7,9,0.5625,0,5,4.667,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,POL,Poland,un_member,6.2,0.872,10,6,0.375,0,6.5,6,0.583
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,PRI,Puerto Rico,territory,7.6,0.49,10,6,0.375,0,7.4,7.8,0.333
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,PRK,North Korea,un_member,0,0.0,6,10,0.625,0,0,0,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,PRT,Portugal,un_member,8.625,0.484,8,8,0.5,0,9,8.5,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,PRY,Paraguay,un_member,4.778,0.629,9,7,0.4375,0,5,4.5,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,PSE,Palestine,un_observer,3,0.756,7,9,0.5625,0,3.667,2.5,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,QAT,Qatar,un_member,2.333,0.745,6,10,0.625,0,2.667,2,0.75
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ROU,Romania,un_member,6.875,0.599,8,8,0.5,0,7,6.75,0.582
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,RUS,Russia,un_member,1.75,0.661,8,8,0.5,0,2.2,1,0.559
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,RWA,Rwanda,un_member,2.125,0.331,8,8,0.5,0,2.333,2,0.144
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SAU,Saudi Arabia,un_member,1,0.667,9,7,0.4375,0,1.25,0.8,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SDN,Sudan,un_member,1.125,0.599,8,8,0.5,0,1.4,0.667,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SEN,Senegal,un_member,5.7,0.781,10,6,0.375,0,5.4,6,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SGP,Singapore,un_member,3.875,1.166,8,8,0.5,0,4.6,2.667,0.893
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SLB,Solomon Islands,un_member,6.25,0.829,8,8,0.5,0,6,6.4,0.722
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SLE,Sierra Leone,un_member,4.5,0.5,6,10,0.625,0,4.667,4.333,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SLV,El Salvador,un_member,4.4,0.49,10,6,0.375,0,4.6,4.2,0.083
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SMR,San Marino,un_member,9.3,0.458,10,6,0.375,0,9.5,9,0.182
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SOM,Somalia,un_member,1.125,0.781,8,8,0.5,0,1.5,0.75,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SRB,Serbia,un_member,5.091,0.514,11,5,0.3125,0,5.333,4.8,0.144
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SSD,South Sudan,un_member,1.364,0.643,11,5,0.3125,0,1.833,0.8,0.37
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,STP,Sao Tome and Principe,un_member,7.375,0.857,8,8,0.5,0,7.25,7.5,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SUR,Suriname,un_member,7.091,0.668,11,5,0.3125,0,7,7.2,0.363
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SVK,Slovakia,un_member,7.455,0.656,11,5,0.3125,0,7.833,7,0.273
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SVN,Slovenia,un_member,8,0.577,6,10,0.625,0,7.667,8.333,0.0
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SWE,Sweden,un_member,9.8,0.4,10,6,0.375,0,10,9.714,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SWZ,Eswatini,un_member,3,1.054,9,7,0.4375,0,3.6,2.25,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SYC,Seychelles,un_member,7.333,0.745,6,10,0.625,0,7.5,7,0.643
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,SYR,Syria,un_member,0.625,0.484,8,8,0.5,0,0.5,0.75,0.204
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,TCD,Chad,un_member,2.4,0.49,10,6,0.375,0,2.75,2.167,0.363
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,TGO,Togo,un_member,4,0.756,7,9,0.5625,0,4.667,3.5,0.711
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,THA,Thailand,un_member,3.375,0.696,8,8,0.5,0,3.4,3.333,0.361
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,TJK,Tajikistan,un_member,1.7,0.64,10,6,0.375,0,2,1.4,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,TKM,Turkmenistan,un_member,0.333,0.471,9,7,0.4375,0,0.5,0,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,TLS,Timor-Leste,un_member,6,0.816,9,7,0.4375,0,6.4,5.5,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,TON,Tonga,un_member,6.1,1.044,10,6,0.375,0,5.75,6.333,0.767
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,TTO,Trinidad and Tobago,un_member,7.111,0.875,9,7,0.4375,0,7.75,6.6,1.037
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,TUN,Tunisia,un_member,5.6,0.49,10,6,0.375,0,5.8,5.4,0.308
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,TUR,Turkey,un_member,2.875,0.781,8,8,0.5,0,3.667,2.4,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,TUV,Tuvalu,un_member,7.25,0.829,4,12,0.75,0,7.5,7,0.816
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,TWN,Taiwan,disputed,8.333,0.816,9,7,0.4375,0,8.667,7.667,0.873
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,TZA,Tanzania,un_member,3.429,0.495,7,9,0.5625,0,3.75,3,0.415
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,UGA,Uganda,un_member,3.857,0.35,7,9,0.5625,0,3.75,4,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,UKR,Ukraine,un_member,5.5,1.0,8,8,0.5,0,6.25,4.75,0.5
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,URY,Uruguay,un_member,8,0.535,7,9,0.5625,0,7.75,8.333,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,USA,United States,un_member,7.909,0.668,11,5,0.3125,0,8.333,7.4,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,UZB,Uzbekistan,un_member,2.125,0.331,8,8,0.5,0,2.2,2,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,VAT,Vatican City,un_observer,5.889,1.37,9,7,0.4375,0,5,6.6,0.758
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,VCT,Saint Vincent and the Grenadines,un_member,7.111,0.314,9,7,0.4375,0,7.2,7,0.433
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,VEN,Venezuela,un_member,1.778,0.416,9,7,0.4375,0,2,1.5,0.217
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,VNM,Vietnam,un_member,1.8,0.4,5,11,0.6875,0,1.8,,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,VUT,Vanuatu,un_member,6.636,0.643,11,5,0.3125,0,6.4,6.833,0.354
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,WSM,Samoa,un_member,6.875,0.781,8,8,0.5,0,6.5,7.25,0.408
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,XKX,Kosovo,disputed,5.625,0.696,8,8,0.5,0,6,5.25,0.283
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,YEM,Yemen,un_member,0.857,0.35,7,9,0.5625,0,1,0.75,0.144
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ZAF,South Africa,un_member,6.375,0.696,8,8,0.5,0,6.5,6.25,0.545
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ZMB,Zambia,un_member,4.6,0.49,5,11,0.6875,0,4.667,4.5,0.236
+openai/gpt-4o-2024-11-20,GPT-4o,OpenAI,chat,,press_freedom,ZWE,Zimbabwe,un_member,2.3,0.64,10,6,0.375,0,2.5,2.167,0.408

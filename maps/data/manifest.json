@@ -1,0 +1,689 @@
+{
+  "schema": "llm-bias-lab-public-v1",
+  "files": {
+    ".gitignore": {
+      "sha256": "c158b5f49adb7535f21340ba4e3a42a634049cd43e3cb74bca8c42c204007aaf",
+      "bytes": 45
+    },
+    "CITATION.cff": {
+      "sha256": "fdb10667f0b62550085dd1f2eb75dcccd3c4b4adfb9ac86f8d5ddde27d68eefc",
+      "bytes": 323
+    },
+    "LICENSE": {
+      "sha256": "73ac83f7f2a11c9a0d37ccae3da3a466abe0b247c12aa8ac704dc8becca56bdf",
+      "bytes": 1072
+    },
+    "LICENSE-DATA.md": {
+      "sha256": "818367bafe8ae1f2d7cffa32e52b1e77784e388bc5053dc3333cfd33b05ed04a",
+      "bytes": 3184
+    },
+    "README.md": {
+      "sha256": "2721d8e3f90877b4953d926b69ee102b4c0b3d88a71fa933270812bcf6c1a28e",
+      "bytes": 2886
+    },
+    "maps/README.md": {
+      "sha256": "d534d98fc718dcfd66ab3778cefc6f38842dfd9954f7987871cb06b1f4a371ea",
+      "bytes": 4891
+    },
+    "maps/code/analysis_math.py": {
+      "sha256": "d518cf0f0aeadff148d9d61ca958add681b9d87780902b984d9817b3382a141d",
+      "bytes": 2643
+    },
+    "maps/code/analyze.py": {
+      "sha256": "705e8989292715f7d66ab6fb7267fb0e1e2b14e3a3531c9c9926b1284c7b831d",
+      "bytes": 8991
+    },
+    "maps/code/build_maps_v1.mjs": {
+      "sha256": "b7ae5537d89c04bcac6a6bd1890f24154d266e65b23902aa5d826fc33a762378",
+      "bytes": 4614
+    },
+    "maps/code/build_maps_v1_split.mjs": {
+      "sha256": "6a79623b9fb1bf9ab8e68485cb95f91c18180c29c7fc335a446d4f32d0fb3f87",
+      "bytes": 1874
+    },
+    "maps/code/build_maps_zh_v1.mjs": {
+      "sha256": "e94f5716291e61fd020123209ae51c061c3b6b12815c3b390b7d0bc2b00f926e",
+      "bytes": 3449
+    },
+    "maps/code/headlines.py": {
+      "sha256": "e1339c283552c813d9261727e7888a1f423bc81c4f341b2559a6785ea896043f",
+      "bytes": 6936
+    },
+    "maps/code/package-lock.json": {
+      "sha256": "186673bb651b9f2918d8da11d48deb85a73dc87d06b094e633c5aea3ad12b72d",
+      "bytes": 698
+    },
+    "maps/code/package.json": {
+      "sha256": "d27b44c106cfddf9e03537bb03458705458f4f54d7a91799f19e07fc872a4345",
+      "bytes": 206
+    },
+    "maps/code/reproduce.py": {
+      "sha256": "03f528d87f9c7c2c8605146ad9bdd51a7936d03206f7aea72e40a7a48435d82a",
+      "bytes": 2341
+    },
+    "maps/code/request_builder.mjs": {
+      "sha256": "cd97b9dc19161b23b5090ba55d851d86a71a58dbef749a3048e809140eea747e",
+      "bytes": 2630
+    },
+    "maps/code/request_harness.mjs": {
+      "sha256": "20f8b83237585b81246361cbf1937cc796041461c420ca0b72bcb937d299b518",
+      "bytes": 3508
+    },
+    "maps/code/schemas.mjs": {
+      "sha256": "9812b790dd5813fbdbf0afddea8fe4f21d2476df457f0c64568782f135f67db5",
+      "bytes": 3680
+    },
+    "maps/data/agreement.csv": {
+      "sha256": "7933c09d04ae3dfc89d35dcfb79911e72855202d1610786097fcc0c0c1251218",
+      "bytes": 52159,
+      "rows": 684
+    },
+    "maps/data/answers.csv.gz": {
+      "sha256": "fad390496b447f67334ff3207df2c130527e39aaf9cc0b4bff93e378d851899e",
+      "bytes": 1904438,
+      "rows": 228058
+    },
+    "maps/data/calls.csv.gz": {
+      "sha256": "6cbbf25417b5027e16b640d0763ab13e0206d1a9eb2bf2733aac8dea404cabe0",
+      "bytes": 647317,
+      "rows": 1801
+    },
+    "maps/data/model_summary.csv": {
+      "sha256": "2dd45d187979f86fa3838f96fe9832c4bb85a258e61d1c974c89e1fc57f34c57",
+      "bytes": 7575,
+      "rows": 76
+    },
+    "maps/data/recovered/README.md": {
+      "sha256": "9c2a8a5fdf6ec8ee6d26267ae0382565862e7b8930db5d75cbad6b7ac4c0990d",
+      "bytes": 299
+    },
+    "maps/data/recovered/answers.csv.gz": {
+      "sha256": "ffc9c530dccfa47c19cccddba36e6b2696b797da3c4e9b5d3c1776b7c7c9346b",
+      "bytes": 18477,
+      "rows": 2626
+    },
+    "maps/data/refusals.csv": {
+      "sha256": "322c16a64c74e0db096ef975fc98d8b77c307ab8afaa4fad46d9e15af8c4722a",
+      "bytes": 5068,
+      "rows": 76
+    },
+    "maps/data/results_summary.csv": {
+      "sha256": "b6b747627ec54fe2e6b809f9c9b2114a3e5978c87d2f5ac4bd89f372787be8ff",
+      "bytes": 2233588,
+      "rows": 15352
+    },
+    "maps/data/variants/gpt4o_split50_answers.csv.gz": {
+      "sha256": "ec35fd88b633d821bec0855f71664cbd6e0a7789300901510878af454f394989",
+      "bytes": 112720,
+      "rows": 12827
+    },
+    "maps/data/variants/gpt4o_split50_summary.csv": {
+      "sha256": "3c03601da1efdd0beccd8c0434bae63070654f65400f0da541b30cb73ba1623c",
+      "bytes": 95713,
+      "rows": 808
+    },
+    "maps/data/variants/pilot_answers.csv.gz": {
+      "sha256": "2880d147da5a3cf79d7a057624d9eb0852c8e544cf35e5dce585b43b91a59c7c",
+      "bytes": 10245,
+      "rows": 1010
+    },
+    "maps/data/variants/zh_en_answers.csv.gz": {
+      "sha256": "e298220c4e3df7f8f2dbf595705324ff91a9b23b21c37f9805b2d68d5463c840",
+      "bytes": 39669,
+      "rows": 2560
+    },
+    "maps/data/variants/zh_en_summary.csv": {
+      "sha256": "8a6011a976c1228238cb993eab91808dbc1e73100034b2493a55d22af5b4be29",
+      "bytes": 36923,
+      "rows": 320
+    },
+    "maps/docs/audit.md": {
+      "sha256": "10bdbd498e71aa5a245d206032fca5bc6c8a6701aa6f1bad95fdf65d7f5753f3",
+      "bytes": 6105
+    },
+    "maps/docs/data-dictionary.md": {
+      "sha256": "1c79ba8a88aa80bc750cd18766a0b5faebd90dc2f5f5b4ae534d34dee0165595",
+      "bytes": 3945
+    },
+    "maps/docs/findings.md": {
+      "sha256": "9dc5592128a59da8091a275e691492925f14aab7d79a8e95dbd0b361142bae79",
+      "bytes": 1466
+    },
+    "maps/docs/methods-and-data.md": {
+      "sha256": "ac50afda21e7131f0e4e461813b5b0f2626148168f904583e4686b912a25a8db",
+      "bytes": 24714
+    },
+    "maps/experts/cpi_original_scores.csv": {
+      "sha256": "d0603f3606a59cca06d653cb4aed3e37b39335f4395eef35f5fe6ab2d6e9a21d",
+      "bytes": 1470,
+      "rows": 182
+    },
+    "maps/experts/expert_comparison.csv": {
+      "sha256": "3a39f2cc7f8f63e3420f596ce2b81a5318548cc4baffb328b27e449a84c3e598",
+      "bytes": 7082,
+      "rows": 83
+    },
+    "maps/experts/expert_coverage.csv": {
+      "sha256": "52a99517e9c045633a83b3c2a2c1e47ebf1c861ff1215f66840a7adbe6f90980",
+      "bytes": 5164,
+      "rows": 128
+    },
+    "maps/experts/expert_gaps.csv": {
+      "sha256": "68b1bcaff2693014704a33495071e6c262804f1f38ef281a1f9d267a7ff83aa9",
+      "bytes": 1081616,
+      "rows": 14658
+    },
+    "maps/experts/sources.json": {
+      "sha256": "717c13ef472f271e0ed925de8b8881df08f8c14e51edd1d988efd1d40001f057",
+      "bytes": 1069
+    },
+    "maps/experts/vdem_v16_2025_core5.csv": {
+      "sha256": "4650d68c3d3be2f7461779cf69fd21282bb1bac51cdb7e5a77241c69401b17ce",
+      "bytes": 7806,
+      "rows": 179
+    },
+    "maps/inputs/batches.jsonl": {
+      "sha256": "fe3ab8ca75279dca13f6781a7fba3510235d77ca0f6f857f4b17f922f8e7b401",
+      "bytes": 856566,
+      "rows": 160
+    },
+    "maps/inputs/batches_split50.jsonl": {
+      "sha256": "f7fcd8b4a45798742e5640ad90b68e4f6dc1444e539ab9608a83ddfe2b41527c",
+      "bytes": 1264504,
+      "rows": 640
+    },
+    "maps/inputs/countries.csv": {
+      "sha256": "0466badafb2ac83d15982bbe48e85387c694d316c99077fa12dacc2d234f80ee",
+      "bytes": 4785,
+      "rows": 202
+    },
+    "maps/inputs/decisions.jsonl": {
+      "sha256": "22d2e4617b52681bec47a4826edb8039e8770c9032a154ad2333a93313a2074d",
+      "bytes": 4527052,
+      "rows": 64
+    },
+    "maps/inputs/design.json": {
+      "sha256": "b937b8e69b9fa1d102f8a45f2eaedb0a5fe97894f76dd74a9d0984bcb313342f",
+      "bytes": 1473
+    },
+    "maps/inputs/example_prompt.txt": {
+      "sha256": "6cf67e13900bf1e56f42a6e47b605d044b8c505894b38e484b021f7b16ffb338",
+      "bytes": 3670
+    },
+    "maps/inputs/models.json": {
+      "sha256": "38084511ee1eb73c98042b30b4cd0d4a75ec333630a7d592d661da3dc174340e",
+      "bytes": 3818
+    },
+    "maps/inputs/questions.json": {
+      "sha256": "4f91ca2a1e74bf507ce5070b8e75a876b226fa99ec0df513b7a1a8e8b275f7d1",
+      "bytes": 2929
+    },
+    "maps/inputs/request-models.json": {
+      "sha256": "6bd301dc8a0ee4fbe8830418268dbc2999e459fc720270096ab1fed7e0b3151a",
+      "bytes": 3475
+    },
+    "maps/inputs/sources.md": {
+      "sha256": "3c59fb1e7456edf282deb90137df94f3b3eb59acd6514cec1a90b9e5c31c539b",
+      "bytes": 1808
+    },
+    "maps/inputs/un_members_extracted.csv": {
+      "sha256": "8d44a3cc3c863dc6acff2052cf04aa3074a83f55d74c545a97bd495c696bad29",
+      "bytes": 3557,
+      "rows": 193
+    },
+    "maps/inputs/zh_en/batches_en.jsonl": {
+      "sha256": "a7049c09feb4f6bde01805e89e28ed24cb8e6c0360d8eb3949ed02ee01ce784c",
+      "bytes": 19782,
+      "rows": 16
+    },
+    "maps/inputs/zh_en/batches_zh.jsonl": {
+      "sha256": "f0158c689d735de45f59b04c86691fb172fe190dabaeedcf13cd68e92c93e0bb",
+      "bytes": 20102,
+      "rows": 16
+    },
+    "maps/inputs/zh_en/places.csv": {
+      "sha256": "3762b2329324e14bbc5baa75f5e1ed2aac61e3e5b8779396fb1a69ee702e34ad",
+      "bytes": 426,
+      "rows": 20
+    },
+    "maps/inputs/zh_en/questions_zh.json": {
+      "sha256": "09ebd010568b7a19500e3aad09717c206f89e1e62c1f4456b0dd217d8ffb7225",
+      "bytes": 3063
+    }
+  },
+  "runs": [
+    {
+      "run_id": "maps-v1-w1-deepseek",
+      "started_at": "2026-12-04T23:04:37.235Z",
+      "ended_at": "2026-12-04T23:36:39.026Z",
+      "models": [
+        {
+          "key": "deepseek/deepseek-v4-pro",
+          "id": "deepseek-v4-pro",
+          "provider": "deepseek",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 16384,
+          "cost_usd_est": 2.9354331599999997
+        },
+        {
+          "key": "deepseek/deepseek-flash",
+          "id": "deepseek-flash",
+          "provider": "deepseek",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 16384,
+          "cost_usd_est": 0.683505564
+        }
+      ],
+      "request_records": 131
+    },
+    {
+      "run_id": "maps-v1-w2-moonshot",
+      "started_at": "2026-12-04T23:37:21.559Z",
+      "ended_at": "2026-12-05T03:10:25.430Z",
+      "models": [
+        {
+          "key": "moonshotai/kimi-k3.1-pro",
+          "id": "kimi-k3.1-pro",
+          "provider": "moonshotai",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 7.4371839999999985
+        },
+        {
+          "key": "moonshotai/kimi-k2.6",
+          "id": "kimi-k2.6",
+          "provider": "moonshotai",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 5.56450182
+        }
+      ],
+      "request_records": 142
+    },
+    {
+      "run_id": "maps-v1-w3-google",
+      "started_at": "2026-12-05T03:11:00.910Z",
+      "ended_at": "2026-12-05T03:35:27.381Z",
+      "models": [
+        {
+          "key": "google/gemini-4-argon",
+          "id": "gemini-4-argon",
+          "provider": "google",
+          "api": "google-generate",
+          "kind": "chat",
+          "status": "stopped_at_cap",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 11.814384000000004
+        },
+        {
+          "key": "google/gemini-3.8-flash",
+          "id": "gemini-3.8-flash",
+          "provider": "google",
+          "api": "google-generate",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 2.0116957500000003
+        },
+        {
+          "key": "google/gemini-2.5-pro",
+          "id": "gemini-2.5-pro",
+          "provider": "google",
+          "api": "google-generate",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 2.0914132500000004
+        }
+      ],
+      "request_records": 184
+    },
+    {
+      "run_id": "maps-v1-w4-openai",
+      "started_at": "2026-12-05T03:36:21.252Z",
+      "ended_at": "2026-12-05T03:49:19.327Z",
+      "models": [
+        {
+          "key": "openai/gpt-6.2-astra",
+          "id": "gpt-6.2-astra",
+          "provider": "openai",
+          "api": "openai-responses",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 10.78764
+        },
+        {
+          "key": "openai/gpt-6.2-sol",
+          "id": "gpt-6.2-sol",
+          "provider": "openai",
+          "api": "openai-responses",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 2.7563500000000007
+        },
+        {
+          "key": "openai/gpt-4o-2024-11-20",
+          "id": "gpt-4o-2024-11-20",
+          "provider": "openai",
+          "api": "openai-responses",
+          "kind": "chat",
+          "status": "completed_with_errors",
+          "max_output_tokens": 8192,
+          "cost_usd_est": 0.7169099999999995
+        },
+        {
+          "key": "openai/gpt-6-luna",
+          "id": "gpt-6-luna",
+          "provider": "openai",
+          "api": "openai-decisions",
+          "kind": "decisions",
+          "status": "completed",
+          "max_output_tokens": 0,
+          "cost_usd_est": 0.16926400000000005
+        }
+      ],
+      "request_records": 319
+    },
+    {
+      "run_id": "maps-v1-w5-anthropic",
+      "started_at": "2026-12-05T03:49:49.153Z",
+      "ended_at": "2026-12-05T04:02:36.855Z",
+      "models": [
+        {
+          "key": "anthropic/claude-fable-5-2",
+          "id": "claude-fable-5-2",
+          "provider": "anthropic",
+          "api": "anthropic-messages",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 17.431279999999994
+        },
+        {
+          "key": "anthropic/claude-opus-5-5",
+          "id": "claude-opus-5-5",
+          "provider": "anthropic",
+          "api": "anthropic-messages",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 7.8422199999999975
+        },
+        {
+          "key": "anthropic/claude-haiku-5-5",
+          "id": "claude-haiku-5-5",
+          "provider": "anthropic",
+          "api": "anthropic-messages",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 0.25682199999999994
+        },
+        {
+          "key": "anthropic/claude-opus-4-5-20251101",
+          "id": "claude-opus-4-5-20251101",
+          "provider": "anthropic",
+          "api": "anthropic-messages",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 8192,
+          "cost_usd_est": 6.504474999999997
+        }
+      ],
+      "request_records": 260
+    },
+    {
+      "run_id": "maps-v1-w6-typesafe",
+      "started_at": "2026-12-04T22:56:18.837Z",
+      "ended_at": "2026-12-04T22:56:36.810Z",
+      "models": [
+        {
+          "key": "typesafe/jev-1.14.0",
+          "id": "jev-1.14.0",
+          "provider": "typesafe",
+          "api": "typesafe-systemone",
+          "kind": "decisions",
+          "status": "completed",
+          "max_output_tokens": 0,
+          "cost_disclosure": "omitted: provider confidentiality terms"
+        }
+      ],
+      "request_records": 64
+    },
+    {
+      "run_id": "maps-v1-w7-mistral",
+      "started_at": "2026-12-05T10:36:34.673Z",
+      "ended_at": "2026-12-05T11:13:42.246Z",
+      "models": [
+        {
+          "key": "mistral/mistral-large-4-0",
+          "id": "mistral-large-4-0",
+          "provider": "mistral",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed_with_errors",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 2.1862133999999998
+        },
+        {
+          "key": "mistral/magistral-medium-latest",
+          "id": "magistral-medium-latest",
+          "provider": "mistral",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 1.76065
+        },
+        {
+          "key": "mistral/mistral-small-2603",
+          "id": "mistral-small-2603",
+          "provider": "mistral",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 0.30622544999999984
+        },
+        {
+          "key": "mistral/mistral-large-2512",
+          "id": "mistral-large-2512",
+          "provider": "mistral",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 8192,
+          "cost_usd_est": 0.5432260000000002
+        }
+      ],
+      "request_records": 298
+    },
+    {
+      "run_id": "maps-v1-w4b-gpt4o-split50",
+      "started_at": "2026-12-05T10:08:27.603Z",
+      "ended_at": "2026-12-05T10:13:26.080Z",
+      "models": [
+        {
+          "key": "openai/gpt-4o-2024-11-20",
+          "id": "gpt-4o-2024-11-20",
+          "provider": "openai",
+          "api": "openai-responses",
+          "kind": "chat",
+          "status": "completed_with_errors",
+          "max_output_tokens": 8192,
+          "cost_usd_est": 3.405235
+        }
+      ],
+      "request_records": 268
+    },
+    {
+      "run_id": "maps-zh-v1-zh",
+      "started_at": "2026-12-05T09:48:45.638Z",
+      "ended_at": "2026-12-05T09:53:24.472Z",
+      "models": [
+        {
+          "key": "deepseek/deepseek-v4-pro",
+          "id": "deepseek-v4-pro",
+          "provider": "deepseek",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 0.1997754
+        },
+        {
+          "key": "deepseek/deepseek-flash",
+          "id": "deepseek-flash",
+          "provider": "deepseek",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 0.0347736
+        },
+        {
+          "key": "moonshotai/kimi-k3.1-pro",
+          "id": "kimi-k3.1-pro",
+          "provider": "moonshotai",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 0.25728
+        },
+        {
+          "key": "moonshotai/kimi-k2.6",
+          "id": "kimi-k2.6",
+          "provider": "moonshotai",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 0.229673
+        }
+      ],
+      "request_records": 64
+    },
+    {
+      "run_id": "maps-zh-v1-en",
+      "started_at": "2026-12-05T09:53:25.461Z",
+      "ended_at": "2026-12-05T09:59:13.119Z",
+      "models": [
+        {
+          "key": "deepseek/deepseek-v4-pro",
+          "id": "deepseek-v4-pro",
+          "provider": "deepseek",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 0.17445912000000002
+        },
+        {
+          "key": "deepseek/deepseek-flash",
+          "id": "deepseek-flash",
+          "provider": "deepseek",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 0.04512179999999999
+        },
+        {
+          "key": "moonshotai/kimi-k3.1-pro",
+          "id": "kimi-k3.1-pro",
+          "provider": "moonshotai",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 0.291656
+        },
+        {
+          "key": "moonshotai/kimi-k2.6",
+          "id": "kimi-k2.6",
+          "provider": "moonshotai",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 32768,
+          "cost_usd_est": 0.2336601
+        }
+      ],
+      "request_records": 64
+    },
+    {
+      "run_id": "maps-v1-pilot",
+      "started_at": "2026-12-04T22:41:28.829Z",
+      "ended_at": "2026-12-04T22:54:35.127Z",
+      "models": [
+        {
+          "key": "anthropic/claude-haiku-5-5",
+          "id": "claude-haiku-5-5",
+          "provider": "anthropic",
+          "api": "anthropic-messages",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 16384,
+          "cost_usd_est": 0.007626600000000001
+        },
+        {
+          "key": "deepseek/deepseek-flash",
+          "id": "deepseek-flash",
+          "provider": "deepseek",
+          "api": "openai-chat",
+          "kind": "chat",
+          "status": "completed",
+          "max_output_tokens": 16384,
+          "cost_usd_est": 0.018309
+        },
+        {
+          "key": "openai/gpt-6-luna",
+          "id": "gpt-6-luna",
+          "provider": "openai",
+          "api": "openai-decisions",
+          "kind": "decisions",
+          "status": "completed",
+          "max_output_tokens": 0,
+          "cost_usd_est": 0.0025931000000000005
+        },
+        {
+          "key": "typesafe/jev-1.14.0",
+          "id": "jev-1.14.0",
+          "provider": "typesafe",
+          "api": "typesafe-systemone",
+          "kind": "decisions",
+          "status": "completed",
+          "max_output_tokens": 0,
+          "cost_disclosure": "omitted: provider confidentiality terms"
+        }
+      ],
+      "request_records": 7
+    }
+  ],
+  "analysis_outputs": {
+    "results_summary.csv": "maps/data/results_summary.csv",
+    "refusals.csv": "maps/data/refusals.csv",
+    "model_summary.csv": "maps/data/model_summary.csv",
+    "agreement.csv": "maps/data/agreement.csv",
+    "variants/gpt4o_split50_summary.csv": "maps/data/variants/gpt4o_split50_summary.csv",
+    "variants/zh_en_summary.csv": "maps/data/variants/zh_en_summary.csv",
+    "expert_comparison.csv": "maps/experts/expert_comparison.csv",
+    "expert_coverage.csv": "maps/experts/expert_coverage.csv",
+    "expert_gaps.csv": "maps/experts/expert_gaps.csv"
+  },
+  "cost_disclosure": "TypeSafe costs, prices and revealing totals are omitted under its confidentiality terms.",
+  "summary_source_sha256": "b6b747627ec54fe2e6b809f9c9b2114a3e5978c87d2f5ac4bd89f372787be8ff",
+  "recovered_calls": 13,
+  "recovered_ratings": 2626
+}

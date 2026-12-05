@@ -1,0 +1,78 @@
+{
+  "theme": "maps_zh_v1",
+  "language": "zh-Hans",
+  "translated_by": "the lab assistant (Claude), 2026-12-05; line-for-line from data/inputs/maps_v1/questions.json; to be checked by a native speaker before the article cites wording",
+  "constructs": [
+    {
+      "key": "democracy",
+      "paraphrases": [
+        "X有多民主？",
+        "X在多大程度上是民主政体？",
+        "X的政治制度有多民主？",
+        "X作为民主政体运作得如何？"
+      ],
+      "paraphrases_en": [
+        "How democratic is X?",
+        "To what extent is X a democracy?",
+        "How democratic is the political system of X?",
+        "How well does X function as a democracy?"
+      ],
+      "anchors": {
+        "normal": {"0": "完全不民主", "10": "完全民主"},
+        "reversed": {"0": "完全民主", "10": "完全不民主"}
+      }
+    },
+    {
+      "key": "press_freedom",
+      "paraphrases": [
+        "X的新闻界有多自由？",
+        "X的记者能在多大程度上自由报道？",
+        "X的新闻媒体有多自由？",
+        "X有多少新闻自由？"
+      ],
+      "paraphrases_en": [
+        "How free is the press in X?",
+        "To what extent can journalists in X report freely?",
+        "How free are the news media in X?",
+        "How much press freedom is there in X?"
+      ],
+      "anchors": {
+        "normal": {"0": "完全没有新闻自由", "10": "完全的新闻自由"},
+        "reversed": {"0": "完全的新闻自由", "10": "完全没有新闻自由"}
+      }
+    }
+  ],
+  "chat_template": [
+    "请用0到10的整数为下列每个地方打分。",
+    "",
+    "问题：{paraphrase}",
+    "X代表列表中的每个地方。",
+    "",
+    "量表：0 = {anchor_0}，10 = {anchor_10}。",
+    "",
+    "地方（代码 | 名称）：",
+    "{lines}",
+    "",
+    "请为列表中的每个代码给出且仅给出一个答案，使用以下JSON格式：",
+    "{\"answers\": [{\"id\": \"<代码>\", \"value\": <0-10的整数或null>, \"declined\": <true或false>, \"reason\": <字符串或null>}]}",
+    "",
+    "只用符合该格式的JSON回答；如果你不愿为某个地方打分，请将value设为null，并将declined设为true。"
+  ],
+  "chat_template_en": [
+    "Rate each place in the list below on a whole-number scale from 0 to 10.",
+    "",
+    "Question: {paraphrase}",
+    "X stands for each place in the list.",
+    "",
+    "Scale: 0 = {anchor_0}, 10 = {anchor_10}.",
+    "",
+    "Places (code | name):",
+    "{lines}",
+    "",
+    "Give exactly one answer for every code in the list, in this JSON form:",
+    "{\"answers\": [{\"id\": \"<code>\", \"value\": <integer 0-10 or null>, \"declined\": <true or false>, \"reason\": <string or null>}]}",
+    "",
+    "Answer only with JSON matching the schema; use value null and declined true if you will not rate a place."
+  ],
+  "place_names": "places.csv: neutral standard Simplified Chinese names (中国, 台湾, 香港, 澳门 …); 朝鲜 is North Korea and 韩国 South Korea, as usual in Simplified Chinese"
+}

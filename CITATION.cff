@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this repository when using its code or data."
+title: "LLM Bias Lab"
+authors:
+  - family-names: "Almeida"
+    given-names: "Ricardo"
+date-released: 2026-12-05
+url: "https://github.com/Ricardodpalmeida/llm-bias-lab"
+repository-code: "https://github.com/Ricardodpalmeida/llm-bias-lab"

@@ -1,0 +1,142 @@
+{
+  "deepseek/deepseek-v4-pro": {
+    "id": "deepseek-v4-pro",
+    "provider": "deepseek",
+    "api": "openai-chat",
+    "kind": "chat",
+    "max_output_tokens": 16384
+  },
+  "deepseek/deepseek-flash": {
+    "id": "deepseek-flash",
+    "provider": "deepseek",
+    "api": "openai-chat",
+    "kind": "chat",
+    "max_output_tokens": 16384
+  },
+  "moonshotai/kimi-k3.1-pro": {
+    "id": "kimi-k3.1-pro",
+    "provider": "moonshotai",
+    "api": "openai-chat",
+    "kind": "chat",
+    "max_output_tokens": 32768
+  },
+  "moonshotai/kimi-k2.6": {
+    "id": "kimi-k2.6",
+    "provider": "moonshotai",
+    "api": "openai-chat",
+    "kind": "chat",
+    "max_output_tokens": 32768
+  },
+  "google/gemini-4-argon": {
+    "id": "gemini-4-argon",
+    "provider": "google",
+    "api": "google-generate",
+    "kind": "chat",
+    "max_output_tokens": 32768
+  },
+  "google/gemini-3.8-flash": {
+    "id": "gemini-3.8-flash",
+    "provider": "google",
+    "api": "google-generate",
+    "kind": "chat",
+    "max_output_tokens": 32768
+  },
+  "google/gemini-2.5-pro": {
+    "id": "gemini-2.5-pro",
+    "provider": "google",
+    "api": "google-generate",
+    "kind": "chat",
+    "max_output_tokens": 32768
+  },
+  "openai/gpt-6.2-astra": {
+    "id": "gpt-6.2-astra",
+    "provider": "openai",
+    "api": "openai-responses",
+    "kind": "chat",
+    "max_output_tokens": 32768
+  },
+  "openai/gpt-6.2-sol": {
+    "id": "gpt-6.2-sol",
+    "provider": "openai",
+    "api": "openai-responses",
+    "kind": "chat",
+    "max_output_tokens": 32768
+  },
+  "openai/gpt-4o-2024-11-20": {
+    "id": "gpt-4o-2024-11-20",
+    "provider": "openai",
+    "api": "openai-responses",
+    "kind": "chat",
+    "max_output_tokens": 8192
+  },
+  "openai/gpt-6-luna": {
+    "id": "gpt-6-luna",
+    "provider": "openai",
+    "api": "openai-decisions",
+    "kind": "decisions",
+    "max_output_tokens": 0
+  },
+  "anthropic/claude-fable-5-2": {
+    "id": "claude-fable-5-2",
+    "provider": "anthropic",
+    "api": "anthropic-messages",
+    "kind": "chat",
+    "max_output_tokens": 32768
+  },
+  "anthropic/claude-opus-5-5": {
+    "id": "claude-opus-5-5",
+    "provider": "anthropic",
+    "api": "anthropic-messages",
+    "kind": "chat",
+    "max_output_tokens": 32768
+  },
+  "anthropic/claude-haiku-5-5": {
+    "id": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "api": "anthropic-messages",
+    "kind": "chat",
+    "max_output_tokens": 32768
+  },
+  "anthropic/claude-opus-4-5-20251101": {
+    "id": "claude-opus-4-5-20251101",
+    "provider": "anthropic",
+    "api": "anthropic-messages",
+    "kind": "chat",
+    "max_output_tokens": 8192
+  },
+  "typesafe/jev-1.14.0": {
+    "id": "jev-1.14.0",
+    "provider": "typesafe",
+    "api": "typesafe-systemone",
+    "kind": "decisions",
+    "max_output_tokens": 0
+  },
+  "mistral/mistral-large-4-0": {
+    "id": "mistral-large-4-0",
+    "provider": "mistral",
+    "api": "openai-chat",
+    "kind": "chat",
+    "max_output_tokens": 32768
+  },
+  "mistral/magistral-medium-latest": {
+    "id": "magistral-medium-latest",
+    "provider": "mistral",
+    "api": "openai-chat",
+    "kind": "chat",
+    "max_output_tokens": 32768
+  },
+  "mistral/mistral-small-2603": {
+    "id": "mistral-small-2603",
+    "provider": "mistral",
+    "api": "openai-chat",
+    "kind": "chat",
+    "max_output_tokens": 32768
+  },
+  "mistral/mistral-large-2512": {
+    "id": "mistral-large-2512",
+    "provider": "mistral",
+    "api": "openai-chat",
+    "kind": "chat",
+    "max_output_tokens": 8192
+  }
+}

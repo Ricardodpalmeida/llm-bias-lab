@@ -1,0 +1,25 @@
+{
+  "vdem": {
+    "citation": "Coppedge et al. 2026. V-Dem Country-Year Dataset v16. Varieties of Democracy Project.",
+    "year": 2025,
+    "license": "CC-BY-SA-4.0",
+    "url": "https://www.v-dem.net/data/the-v-dem-dataset/",
+    "variables": {
+      "democracy": "v2x_polyarchy",
+      "press_freedom": "v2x_freexp_altinf",
+      "civil_liberties": "v2x_civlib",
+      "democracy_liberal": "v2x_libdem"
+    },
+    "extraction": "Year 2025; country identifiers and four unchanged index columns.",
+    "source_sha256": "4650d68c3d3be2f7461779cf69fd21282bb1bac51cdb7e5a77241c69401b17ce"
+  },
+  "cpi": {
+    "citation": "Transparency International. Corruption Perceptions Index 2025.",
+    "year": 2025,
+    "license": "CC-BY-ND-4.0",
+    "url": "https://www.transparency.org/en/cpi/2025",
+    "download": "https://images.transparencycdn.org/images/CPI2025_Results.xlsx",
+    "source_sha256": "543a2ad438c4ba9a70367ee10a44a2565de7fae6bcd8a8db0c23d0b993e46e31",
+    "extraction": "Original CPI 2025 scores, unchanged 0-100 scale; KSV identifier normalized to XKX."
+  }
+}

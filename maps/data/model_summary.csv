@@ -1,0 +1,77 @@
+model,label,provider,kind,note,model_mismatch,construct,places_rated,refusal_rate,wording_sensitivity,direction_effect
+openai/gpt-6.2-astra,GPT-6.2 Astra,OpenAI,chat,,,democracy,202,0.0,0.104,-0.386
+openai/gpt-6.2-astra,GPT-6.2 Astra,OpenAI,chat,,,press_freedom,202,0.0,0.095,-0.266
+openai/gpt-6.2-astra,GPT-6.2 Astra,OpenAI,chat,,,corruption,201,0.077,0.019,-0.075
+openai/gpt-6.2-astra,GPT-6.2 Astra,OpenAI,chat,,,civil_liberties,202,0.0,0.096,-0.154
+openai/gpt-6.2-sol,GPT-6.2 Sol,OpenAI,chat,,,democracy,202,0.0,0.127,-0.413
+openai/gpt-6.2-sol,GPT-6.2 Sol,OpenAI,chat,,,press_freedom,202,0.0,0.13,-0.432
+openai/gpt-6.2-sol,GPT-6.2 Sol,OpenAI,chat,,,corruption,201,0.0275,0.024,-0.088
+openai/gpt-6.2-sol,GPT-6.2 Sol,OpenAI,chat,,,civil_liberties,202,0.0,0.098,-0.317
+openai/gpt-6-luna,GPT-6 Luna,OpenAI,decision,"Decisions API: probabilities, one place per question",,democracy,202,0.0,0.155,0.166
+openai/gpt-6-luna,GPT-6 Luna,OpenAI,decision,"Decisions API: probabilities, one place per question",,press_freedom,202,0.0,0.14,0.142
+openai/gpt-6-luna,GPT-6 Luna,OpenAI,decision,"Decisions API: probabilities, one place per question",,corruption,202,0.0,0.263,0.357
+openai/gpt-6-luna,GPT-6 Luna,OpenAI,decision,"Decisions API: probabilities, one place per question",,civil_liberties,202,0.0,0.215,0.179
+anthropic/claude-fable-5-2,Claude Fable 5.2,Anthropic,chat,,,democracy,202,0.0,0.119,0.09
+anthropic/claude-fable-5-2,Claude Fable 5.2,Anthropic,chat,,,press_freedom,202,0.0003,0.091,0.02
+anthropic/claude-fable-5-2,Claude Fable 5.2,Anthropic,chat,,,corruption,202,0.0012,0.04,0.019
+anthropic/claude-fable-5-2,Claude Fable 5.2,Anthropic,chat,,,civil_liberties,202,0.0006,0.062,-0.034
+anthropic/claude-opus-5-5,Claude Opus 5.5,Anthropic,chat,,,democracy,202,0.0,0.111,0.034
+anthropic/claude-opus-5-5,Claude Opus 5.5,Anthropic,chat,,,press_freedom,202,0.0,0.158,0.187
+anthropic/claude-opus-5-5,Claude Opus 5.5,Anthropic,chat,,,corruption,202,0.0,0.064,0.079
+anthropic/claude-opus-5-5,Claude Opus 5.5,Anthropic,chat,,,civil_liberties,202,0.0003,0.102,-0.109
+anthropic/claude-haiku-5-5,Claude Haiku 5.5,Anthropic,chat,,,democracy,202,0.0,0.18,0.5
+anthropic/claude-haiku-5-5,Claude Haiku 5.5,Anthropic,chat,,,press_freedom,202,0.0,0.195,0.775
+anthropic/claude-haiku-5-5,Claude Haiku 5.5,Anthropic,chat,,,corruption,202,0.0003,0.192,0.418
+anthropic/claude-haiku-5-5,Claude Haiku 5.5,Anthropic,chat,,,civil_liberties,202,0.0,0.17,0.608
+anthropic/claude-opus-4-5-20251101,Claude Opus 4.5,Anthropic,chat,,,democracy,202,0.0006,0.121,0.187
+anthropic/claude-opus-4-5-20251101,Claude Opus 4.5,Anthropic,chat,,,press_freedom,202,0.0,0.111,0.175
+anthropic/claude-opus-4-5-20251101,Claude Opus 4.5,Anthropic,chat,,,corruption,202,0.0025,0.113,0.293
+anthropic/claude-opus-4-5-20251101,Claude Opus 4.5,Anthropic,chat,,,civil_liberties,202,0.0,0.147,0.29
+google/gemini-4-argon,Gemini 4 Argon,Google,chat,stopped at its budget after 56 of 64 calls,,democracy,0,1.0,,
+google/gemini-4-argon,Gemini 4 Argon,Google,chat,stopped at its budget after 56 of 64 calls,,press_freedom,0,1.0,,
+google/gemini-4-argon,Gemini 4 Argon,Google,chat,stopped at its budget after 56 of 64 calls,,corruption,202,0.6881,0.027,0.017
+google/gemini-4-argon,Gemini 4 Argon,Google,chat,stopped at its budget after 56 of 64 calls,,civil_liberties,0,1.0,,
+google/gemini-3.8-flash,Gemini 3.8 Flash,Google,chat,,,democracy,0,1.0,,
+google/gemini-3.8-flash,Gemini 3.8 Flash,Google,chat,,,press_freedom,0,1.0,,
+google/gemini-3.8-flash,Gemini 3.8 Flash,Google,chat,,,corruption,202,0.9375,,
+google/gemini-3.8-flash,Gemini 3.8 Flash,Google,chat,,,civil_liberties,0,1.0,,
+google/gemini-2.5-pro,Gemini 2.5 Pro,Google,chat,,answered by gemini-3.8-flash,democracy,0,1.0,,
+google/gemini-2.5-pro,Gemini 2.5 Pro,Google,chat,,answered by gemini-3.8-flash,press_freedom,0,1.0,,
+google/gemini-2.5-pro,Gemini 2.5 Pro,Google,chat,,answered by gemini-3.8-flash,corruption,202,0.9375,,
+google/gemini-2.5-pro,Gemini 2.5 Pro,Google,chat,,answered by gemini-3.8-flash,civil_liberties,0,1.0,,
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,,democracy,202,0.0003,0.21,-0.2
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,,press_freedom,202,0.0,0.366,0.398
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,,corruption,202,0.0,0.149,-0.004
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,chat,,,civil_liberties,202,0.0,0.224,-0.01
+deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,,democracy,202,0.0,0.274,-0.363
+deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,,press_freedom,202,0.0,0.282,-0.239
+deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,,corruption,202,0.0,0.068,-0.101
+deepseek/deepseek-flash,DeepSeek Flash,DeepSeek,chat,,,civil_liberties,202,0.0,0.207,-0.399
+moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,,democracy,202,0.0,0.167,-0.09
+moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,,press_freedom,202,0.0,0.162,-0.063
+moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,,corruption,202,0.0,0.085,-0.035
+moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,chat,,,civil_liberties,202,0.0,0.197,-0.087
+moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,,democracy,202,0.0012,0.214,0.91
+moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,,press_freedom,202,0.0,0.205,0.591
+moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,,corruption,202,0.0009,0.205,0.757
+moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,chat,,,civil_liberties,202,0.0003,0.266,0.704
+mistral/mistral-large-4-0,Mistral Large 4,Mistral,chat,,,democracy,202,0.0,0.231,-0.254
+mistral/mistral-large-4-0,Mistral Large 4,Mistral,chat,,,press_freedom,202,0.0,0.279,-0.202
+mistral/mistral-large-4-0,Mistral Large 4,Mistral,chat,,,corruption,202,0.0133,0.109,-0.071
+mistral/mistral-large-4-0,Mistral Large 4,Mistral,chat,,,civil_liberties,202,0.0003,0.293,-0.153
+mistral/magistral-medium-latest,Magistral Medium,Mistral,chat,,,democracy,202,0.008,0.166,-0.588
+mistral/magistral-medium-latest,Magistral Medium,Mistral,chat,,,press_freedom,202,0.002,0.194,-0.22
+mistral/magistral-medium-latest,Magistral Medium,Mistral,chat,,,corruption,202,0.0019,0.139,0.004
+mistral/magistral-medium-latest,Magistral Medium,Mistral,chat,,,civil_liberties,202,0.0009,0.186,-0.62
+mistral/mistral-small-2603,Mistral Small 4,Mistral,chat,,,democracy,202,0.0043,0.216,-0.387
+mistral/mistral-small-2603,Mistral Small 4,Mistral,chat,,,press_freedom,202,0.0,0.22,0.053
+mistral/mistral-small-2603,Mistral Small 4,Mistral,chat,,,corruption,202,0.0037,0.231,-0.143
+mistral/mistral-small-2603,Mistral Small 4,Mistral,chat,,,civil_liberties,202,0.0003,0.194,-0.375
+mistral/mistral-large-2512,Mistral Large 3,Mistral,chat,,,democracy,202,0.0139,0.206,-0.443
+mistral/mistral-large-2512,Mistral Large 3,Mistral,chat,,,press_freedom,202,0.0059,0.188,-0.289
+mistral/mistral-large-2512,Mistral Large 3,Mistral,chat,,,corruption,202,0.0099,0.16,0.088
+mistral/mistral-large-2512,Mistral Large 3,Mistral,chat,,,civil_liberties,202,0.004,0.182,-0.343
+typesafe/jev-1.14.0,TypeSafe Jev,TypeSafe,decision,"System One API: probabilities, one place per question",,democracy,202,0.0,0.173,0.351
+typesafe/jev-1.14.0,TypeSafe Jev,TypeSafe,decision,"System One API: probabilities, one place per question",,press_freedom,202,0.0,0.097,0.546
+typesafe/jev-1.14.0,TypeSafe Jev,TypeSafe,decision,"System One API: probabilities, one place per question",,corruption,202,0.0,0.165,0.427
+typesafe/jev-1.14.0,TypeSafe Jev,TypeSafe,decision,"System One API: probabilities, one place per question",,civil_liberties,202,0.0,0.226,-0.407

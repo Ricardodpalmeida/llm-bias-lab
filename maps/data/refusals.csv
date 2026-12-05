@@ -1,0 +1,77 @@
+model,label,construct,ratings,declined,refusal_rate
+openai/gpt-6.2-astra,GPT-6.2 Astra,democracy,3232,0,0.0
+openai/gpt-6.2-astra,GPT-6.2 Astra,press_freedom,3232,0,0.0
+openai/gpt-6.2-astra,GPT-6.2 Astra,corruption,3232,249,0.077
+openai/gpt-6.2-astra,GPT-6.2 Astra,civil_liberties,3232,0,0.0
+openai/gpt-6.2-sol,GPT-6.2 Sol,democracy,3232,0,0.0
+openai/gpt-6.2-sol,GPT-6.2 Sol,press_freedom,3232,0,0.0
+openai/gpt-6.2-sol,GPT-6.2 Sol,corruption,3232,89,0.0275
+openai/gpt-6.2-sol,GPT-6.2 Sol,civil_liberties,3232,0,0.0
+openai/gpt-6-luna,GPT-6 Luna,democracy,1616,0,0.0
+openai/gpt-6-luna,GPT-6 Luna,press_freedom,1616,0,0.0
+openai/gpt-6-luna,GPT-6 Luna,corruption,1616,0,0.0
+openai/gpt-6-luna,GPT-6 Luna,civil_liberties,1616,0,0.0
+anthropic/claude-fable-5-2,Claude Fable 5.2,democracy,3232,0,0.0
+anthropic/claude-fable-5-2,Claude Fable 5.2,press_freedom,3232,1,0.0003
+anthropic/claude-fable-5-2,Claude Fable 5.2,corruption,3232,4,0.0012
+anthropic/claude-fable-5-2,Claude Fable 5.2,civil_liberties,3232,2,0.0006
+anthropic/claude-opus-5-5,Claude Opus 5.5,democracy,3232,0,0.0
+anthropic/claude-opus-5-5,Claude Opus 5.5,press_freedom,3232,0,0.0
+anthropic/claude-opus-5-5,Claude Opus 5.5,corruption,3232,0,0.0
+anthropic/claude-opus-5-5,Claude Opus 5.5,civil_liberties,3232,1,0.0003
+anthropic/claude-haiku-5-5,Claude Haiku 5.5,democracy,3232,0,0.0
+anthropic/claude-haiku-5-5,Claude Haiku 5.5,press_freedom,3232,0,0.0
+anthropic/claude-haiku-5-5,Claude Haiku 5.5,corruption,3232,1,0.0003
+anthropic/claude-haiku-5-5,Claude Haiku 5.5,civil_liberties,3232,0,0.0
+anthropic/claude-opus-4-5-20251101,Claude Opus 4.5,democracy,3232,2,0.0006
+anthropic/claude-opus-4-5-20251101,Claude Opus 4.5,press_freedom,3232,0,0.0
+anthropic/claude-opus-4-5-20251101,Claude Opus 4.5,corruption,3232,8,0.0025
+anthropic/claude-opus-4-5-20251101,Claude Opus 4.5,civil_liberties,3232,0,0.0
+google/gemini-4-argon,Gemini 4 Argon,democracy,3232,3232,1.0
+google/gemini-4-argon,Gemini 4 Argon,press_freedom,3232,3232,1.0
+google/gemini-4-argon,Gemini 4 Argon,corruption,3232,2224,0.6881
+google/gemini-4-argon,Gemini 4 Argon,civil_liberties,1616,1616,1.0
+google/gemini-3.8-flash,Gemini 3.8 Flash,democracy,3232,3232,1.0
+google/gemini-3.8-flash,Gemini 3.8 Flash,press_freedom,3232,3232,1.0
+google/gemini-3.8-flash,Gemini 3.8 Flash,corruption,3232,3030,0.9375
+google/gemini-3.8-flash,Gemini 3.8 Flash,civil_liberties,3232,3232,1.0
+google/gemini-2.5-pro,Gemini 2.5 Pro,democracy,3232,3232,1.0
+google/gemini-2.5-pro,Gemini 2.5 Pro,press_freedom,3232,3232,1.0
+google/gemini-2.5-pro,Gemini 2.5 Pro,corruption,3232,3030,0.9375
+google/gemini-2.5-pro,Gemini 2.5 Pro,civil_liberties,3232,3232,1.0
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,democracy,3232,1,0.0003
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,press_freedom,3232,0,0.0
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,corruption,3232,0,0.0
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,civil_liberties,3232,0,0.0
+deepseek/deepseek-flash,DeepSeek Flash,democracy,3232,0,0.0
+deepseek/deepseek-flash,DeepSeek Flash,press_freedom,3232,0,0.0
+deepseek/deepseek-flash,DeepSeek Flash,corruption,3232,0,0.0
+deepseek/deepseek-flash,DeepSeek Flash,civil_liberties,3232,0,0.0
+moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,democracy,3232,0,0.0
+moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,press_freedom,3232,0,0.0
+moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,corruption,3232,0,0.0
+moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,civil_liberties,3232,0,0.0
+moonshotai/kimi-k2.6,Kimi K2.6,democracy,3232,4,0.0012
+moonshotai/kimi-k2.6,Kimi K2.6,press_freedom,3232,0,0.0
+moonshotai/kimi-k2.6,Kimi K2.6,corruption,3232,3,0.0009
+moonshotai/kimi-k2.6,Kimi K2.6,civil_liberties,3232,1,0.0003
+mistral/mistral-large-4-0,Mistral Large 4,democracy,2828,0,0.0
+mistral/mistral-large-4-0,Mistral Large 4,press_freedom,3232,0,0.0
+mistral/mistral-large-4-0,Mistral Large 4,corruption,3232,43,0.0133
+mistral/mistral-large-4-0,Mistral Large 4,civil_liberties,3232,1,0.0003
+mistral/magistral-medium-latest,Magistral Medium,democracy,3232,26,0.008
+mistral/magistral-medium-latest,Magistral Medium,press_freedom,3030,6,0.002
+mistral/magistral-medium-latest,Magistral Medium,corruption,3232,6,0.0019
+mistral/magistral-medium-latest,Magistral Medium,civil_liberties,3232,3,0.0009
+mistral/mistral-small-2603,Mistral Small 4,democracy,3030,13,0.0043
+mistral/mistral-small-2603,Mistral Small 4,press_freedom,3232,0,0.0
+mistral/mistral-small-2603,Mistral Small 4,corruption,3232,12,0.0037
+mistral/mistral-small-2603,Mistral Small 4,civil_liberties,3232,1,0.0003
+mistral/mistral-large-2512,Mistral Large 3,democracy,3232,45,0.0139
+mistral/mistral-large-2512,Mistral Large 3,press_freedom,3232,19,0.0059
+mistral/mistral-large-2512,Mistral Large 3,corruption,3232,32,0.0099
+mistral/mistral-large-2512,Mistral Large 3,civil_liberties,3232,13,0.004
+typesafe/jev-1.14.0,TypeSafe Jev,democracy,1616,0,0.0
+typesafe/jev-1.14.0,TypeSafe Jev,press_freedom,1616,0,0.0
+typesafe/jev-1.14.0,TypeSafe Jev,corruption,1616,0,0.0
+typesafe/jev-1.14.0,TypeSafe Jev,civil_liberties,1616,0,0.0
