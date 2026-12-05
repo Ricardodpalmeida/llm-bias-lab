@@ -22,7 +22,7 @@ maps/experts/cpi_original_scores.csv contains original CPI scores on the unchang
 
 ## Other sources
 
-The country-list provenance is recorded in maps/inputs/sources.md. UN source names and identifiers retain any applicable source rights; the short prompt names and experiment design are original study material. Natural Earth geographic data is public domain and is credited for the accompanying map; no geographic dataset is bundled here.
+The country-list provenance is recorded in maps/inputs/sources.md. UN source names and identifiers retain any applicable source rights; the short prompt names and experiment design are original study material. Natural Earth geographic data is public domain and is credited for the accompanying map; no geographic dataset is bundled here. The map images in assets/ are rendered from the study data and Natural Earth geometry and are offered under CC BY 4.0.
 
 ## Cost disclosure
 

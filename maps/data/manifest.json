@@ -14,16 +14,16 @@
       "bytes": 1072
     },
     "LICENSE-DATA.md": {
-      "sha256": "818367bafe8ae1f2d7cffa32e52b1e77784e388bc5053dc3333cfd33b05ed04a",
-      "bytes": 3184
+      "sha256": "dac4c0e8c768bda34b4e5dc60294013a749239b075db0e7d448f91f9e7cf8ec1",
+      "bytes": 3303
     },
     "README.md": {
-      "sha256": "2721d8e3f90877b4953d926b69ee102b4c0b3d88a71fa933270812bcf6c1a28e",
-      "bytes": 2886
+      "sha256": "1cfaabafa04b6f34fc951f8c85a73dff34c7a42306c0190a1c422fa1cfa61417",
+      "bytes": 5419
     },
     "maps/README.md": {
-      "sha256": "d534d98fc718dcfd66ab3778cefc6f38842dfd9954f7987871cb06b1f4a371ea",
-      "bytes": 4891
+      "sha256": "7cc6ddf0b3cb6b0a0bad4ee44602ea261f6b807cf1a2293d297ee8411d76311a",
+      "bytes": 4571
     },
     "maps/code/analysis_math.py": {
       "sha256": "d518cf0f0aeadff148d9d61ca958add681b9d87780902b984d9817b3382a141d",
@@ -46,7 +46,7 @@
       "bytes": 3449
     },
     "maps/code/headlines.py": {
-      "sha256": "e1339c283552c813d9261727e7888a1f423bc81c4f341b2559a6785ea896043f",
+      "sha256": "70b938d05a3022bedf42e212eb715063ff35ee7cd98d4ee146b7bc46f9fd5194",
       "bytes": 6936
     },
     "maps/code/package-lock.json": {
@@ -58,8 +58,8 @@
       "bytes": 206
     },
     "maps/code/reproduce.py": {
-      "sha256": "03f528d87f9c7c2c8605146ad9bdd51a7936d03206f7aea72e40a7a48435d82a",
-      "bytes": 2341
+      "sha256": "22163763160a2902310a8f57d188a4b3e24e4531216ed34f5c44cb137a000afc",
+      "bytes": 2343
     },
     "maps/code/request_builder.mjs": {
       "sha256": "cd97b9dc19161b23b5090ba55d851d86a71a58dbef749a3048e809140eea747e",
@@ -146,8 +146,8 @@
       "bytes": 3945
     },
     "maps/docs/findings.md": {
-      "sha256": "9dc5592128a59da8091a275e691492925f14aab7d79a8e95dbd0b361142bae79",
-      "bytes": 1466
+      "sha256": "96dc730f218f43993a7aa9967edb8619e7d90781944dbc5dae9c6bd4891f8ce0",
+      "bytes": 1198
     },
     "maps/docs/methods-and-data.md": {
       "sha256": "ac50afda21e7131f0e4e461813b5b0f2626148168f904583e4686b912a25a8db",

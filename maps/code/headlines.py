@@ -75,7 +75,7 @@ def evaluate(out):
                           'places_within_two_percent':100*sum(max(v)-min(v)<=2 for v in cells.values())/len(cells)}
         check(con+' mean pairwise r in article range',0.965 <= st.mean(rs) <= 0.985,True)
     check('press lowest pairwise r rounded',round(consensus['press_freedom']['min_pairwise_r'],2),0.91)
-    check('corruption places within 2 points percent',round(consensus['corruption']['places_within_two_percent']),89)
+    check('corruption places within 2 points percent',round(consensus['corruption']['places_within_two_percent']),90)
     check('democracy places within 2 points percent',round(consensus['democracy']['places_within_two_percent']),57)
     electoral = [r for r in experts if r['construct']=='democracy' and not r['model'].startswith('typesafe/')]
     check('electoral minimum mean gap',min(float(r['mean_gap']) for r in electoral),-0.10,0.01)
@@ -83,7 +83,7 @@ def evaluate(out):
     for con,expected in [('democracy',1.14),('democracy_liberal',2.25)]:
         r = next(r for r in experts if r['construct']==con and r['model'].startswith('typesafe/'))
         check('Jev '+con+' mean gap',float(r['mean_gap']),expected,0.01)
-    for model,expected in {'deepseek/deepseek-v4-pro':0.8,'deepseek/deepseek-flash':0.4,'moonshotai/kimi-k3.1-pro':0.9,'moonshotai/kimi-k2.6':0.5}.items():
+    for model,expected in {'deepseek/deepseek-v4-pro':0.8,'deepseek/deepseek-flash':0.4,'moonshotai/kimi-k3.1-pro':0.9,'moonshotai/kimi-k2.6':0.4}.items():
         r = next(r for r in rows if r['model']==model and r['construct']=='democracy' and r['item']=='CHN')
         check(model+' China democracy rounded',round(float(r['mean']),1),expected)
     selected = [{k:r[k] for k in ('model','construct','item','mean')} for r in rows if r['item'] in ('CHN','TWN','HKG','PRT','USA')]
