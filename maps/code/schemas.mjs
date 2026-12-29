@@ -17,7 +17,7 @@ export function countryRatings(ids) {
     });
   const expected = new Set(ids);
   return z
-    .object({ answers: z.array(answer) })
+    .object({ answers: z.array(answer).max(ids.length) })
     .strict()
     .superRefine((doc, ctx) => {
       const seen = new Set();
